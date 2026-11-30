@@ -1,23 +1,23 @@
 # Veteran Reality Check
 
-Generated: 2026-11-23T15:55:05.446Z
+Generated: 2026-11-30T16:56:37.099Z
 
-- Adjusted players: 379
+- Adjusted players: 381
 - Elite-league adjustments: 29
-- Non-elite-league adjustments: 350
+- Non-elite-league adjustments: 352
 - Goalkeeper adjustments: 103
-- Outfield adjustments: 276
+- Outfield adjustments: 278
 - Maximum reduction: -4
 
 ## Adjustments
 
 - Cristiano Ronaldo dos Santos Aveiro (41, Al-Nassr FC): 95 → 91 — veteran reality adjustment: age 41, non-elite league, outfield, current value retained
+- Thiago Silva (42, Fluminense Football Club): 92 → 88 — veteran reality adjustment: age 42, non-elite league, outfield, low current value
 - Givanildo Vieira de Souza (40, Fluminense Football Club): 91 → 87 — veteran reality adjustment: age 40, non-elite league, outfield, low current value
-- Thiago Silva (41, Fluminense Football Club): 91 → 87 — veteran reality adjustment: age 41, non-elite league, outfield, low current value
 - Abdallah Mahmoud Said (41, Zamalek SC): 90 → 86 — veteran reality adjustment: age 41, non-elite league, outfield, low current value
 - André-Pierre Gignac (40, Tigres UANL): 90 → 86 — veteran reality adjustment: age 40, non-elite league, outfield, low current value
 - Diego Chará (40, Portland Timbers): 89 → 85 — veteran reality adjustment: age 40, non-elite league, outfield, low current value
-- Fábio Deivson Lopes Maciel (45, Fluminense Football Club): 93 → 90 — veteran reality adjustment: age 45, non-elite league, GK, low current value
+- Fábio Deivson Lopes Maciel (46, Fluminense Football Club): 93 → 90 — veteran reality adjustment: age 46, non-elite league, GK, low current value
 - Luka Modrić (40, AC Milan): 93 → 90 — veteran reality adjustment: age 40, elite league, outfield, low current value
 - Denis Onyango (41, Mamelodi Sundowns FC): 91 → 88 — veteran reality adjustment: age 41, non-elite league, GK, low current value
 - Edin Dzeko (40, FC Schalke 04): 91 → 88 — veteran reality adjustment: age 40, elite league, outfield, low current value
@@ -98,6 +98,7 @@ Generated: 2026-11-23T15:55:05.446Z
 - Nicolás Lodeiro (37, Club Nacional): 88 → 86 — veteran reality adjustment: age 37, non-elite league, outfield, low current value
 - Omar Al-Somah (37, Without Club): 88 → 86 — veteran reality adjustment: age 37, non-elite league, outfield, low current value
 - Orhan Ovacıklı (37, Erzurumspor FK): 88 → 86 — veteran reality adjustment: age 37, non-elite league, outfield, low current value
+- Paulo Henrique Chagas de Lima (37, Fluminense Football Club): 88 → 86 — veteran reality adjustment: age 37, non-elite league, outfield, low current value
 - Rafael Pires Monteiro (37, São Paulo Futebol Clube): 88 → 86 — veteran reality adjustment: age 37, non-elite league, GK, low current value
 - Richard O'Donnell (37, Derby County): 88 → 86 — veteran reality adjustment: age 37, non-elite league, GK, low current value
 - Sean Johnson (37, D.C. United): 88 → 86 — veteran reality adjustment: age 37, non-elite league, GK, low current value
@@ -202,7 +203,6 @@ Generated: 2026-11-23T15:55:05.446Z
 - Moussa Sissoko (36, Panathinaikos): 88 → 87 — veteran reality adjustment: age 36, non-elite league, outfield, low current value
 - Nick Viergever (37, PEC Zwolle): 88 → 87 — veteran reality adjustment: age 37, elite league, outfield, low current value
 - Nicolas Höfler (36, SC Freiburg II): 88 → 87 — veteran reality adjustment: age 36, non-elite league, outfield, low current value
-- Paulo Henrique Chagas de Lima (36, Fluminense Football Club): 88 → 87 — veteran reality adjustment: age 36, non-elite league, outfield, low current value
 - Rafael Cabral Barbosa (36, Real Salt Lake City): 88 → 87 — veteran reality adjustment: age 36, non-elite league, GK, low current value
 - Rafael Tolói (35, São Paulo Futebol Clube): 88 → 87 — veteran reality adjustment: age 35, non-elite league, outfield, low current value
 - Rémy Cabella (36, Olympiacos Piraeus): 88 → 87 — veteran reality adjustment: age 36, non-elite league, outfield, low current value
@@ -249,6 +249,7 @@ Generated: 2026-11-23T15:55:05.446Z
 - Bart Schenkeveld (34, Without Club): 87 → 86 — veteran reality adjustment: age 34, non-elite league, outfield, low current value
 - Bartolomeu Jacinto Quissanga (35, Botafogo de Futebol e Regatas): 87 → 86 — veteran reality adjustment: age 35, non-elite league, outfield, low current value
 - Ben Mee (36, Retired): 87 → 86 — veteran reality adjustment: age 36, non-elite league, outfield, low current value
+- Bernard Anício Caldeira Duarte (34, Clube Atlético Mineiro): 87 → 86 — veteran reality adjustment: age 34, non-elite league, outfield, low current value
 - Brad Stuver (35, Austin FC): 87 → 86 — veteran reality adjustment: age 35, non-elite league, GK, low current value
 - Brecht Dejaegere (35, KV Kortrijk): 87 → 86 — veteran reality adjustment: age 35, non-elite league, outfield, low current value
 - Bruno Godeau (34, SK Beveren): 87 → 86 — veteran reality adjustment: age 34, non-elite league, outfield, low current value
@@ -344,6 +345,7 @@ Generated: 2026-11-23T15:55:05.446Z
 - Paulo Oliveira (34, Al-Fayha FC): 87 → 86 — veteran reality adjustment: age 34, non-elite league, outfield, low current value
 - Rachid Ghezzal (34, Without Club): 87 → 86 — veteran reality adjustment: age 34, non-elite league, outfield, low current value
 - Raphael da Silva Arruda (34, Al-Faisaly FC): 87 → 86 — veteran reality adjustment: age 34, non-elite league, outfield, low current value
+- Renê Rodrigues Martins (34, Fluminense Football Club): 87 → 86 — veteran reality adjustment: age 34, non-elite league, outfield, low current value
 - Reyaad Pieterse (34, Mamelodi Sundowns FC): 87 → 86 — veteran reality adjustment: age 34, non-elite league, GK, low current value
 - Rhyan Grant (35, Sydney FC): 87 → 86 — veteran reality adjustment: age 35, non-elite league, outfield, low current value
 - Robbie Brady (34, Without Club): 87 → 86 — veteran reality adjustment: age 34, non-elite league, outfield, low current value

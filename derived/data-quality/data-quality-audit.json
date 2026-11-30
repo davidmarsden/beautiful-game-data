@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T15:55:16.696Z",
+  "generated_at": "2026-11-30T16:56:47.906Z",
   "policy": {
     "version": "tbg-data-quality-audit-v1.0",
     "top_club_slots": 80,
@@ -46,7 +46,7 @@
     "critical": 0,
     "first_team_target_met": 35,
     "development_target_met": 2,
-    "review_items": 84
+    "review_items": 85
   },
   "tracked_prospects": [
     {
@@ -1989,8 +1989,8 @@
       "senior_players": 20,
       "development_players_u21": 4,
       "depth": {
-        "MID": 8,
         "DEF": 8,
+        "MID": 8,
         "GK": 3,
         "ATT": 5
       },
@@ -1998,6 +1998,13 @@
       "development_candidates_missing": 0,
       "elite_youth_missing": [],
       "suspicious_ratings": [
+        {
+          "player_name": "Antonee Robinson",
+          "rating": 91,
+          "expected_rating": 87,
+          "gap": 4,
+          "market_value_eur": 22000000
+        },
         {
           "player_name": "Alex Iwobi",
           "rating": 91,
@@ -2022,7 +2029,7 @@
         {
           "severity": "review",
           "type": "rating_sanity",
-          "detail": "1 ratings differ materially from value benchmark"
+          "detail": "2 ratings differ materially from value benchmark"
         }
       ]
     },
@@ -3518,15 +3525,15 @@
       "club_id": "2462",
       "league": "Brasileirão",
       "country": "Brazil",
-      "imported_players": 35,
-      "published_players": 35,
+      "imported_players": 37,
+      "published_players": 37,
       "senior_players": 32,
-      "development_players_u21": 3,
+      "development_players_u21": 5,
       "depth": {
         "GK": 3,
+        "DEF": 14,
         "MID": 10,
-        "DEF": 13,
-        "ATT": 9
+        "ATT": 10
       },
       "senior_candidates_missing": 0,
       "development_candidates_missing": 0,
@@ -3538,7 +3545,7 @@
         {
           "severity": "warning",
           "type": "development_depth",
-          "detail": "3/15 U21 players"
+          "detail": "5/15 U21 players"
         }
       ]
     },
@@ -4009,6 +4016,19 @@
       "expected_rating": 87,
       "gap": 4,
       "transfermarkt_player_id": "493003"
+    },
+    {
+      "priority": "medium",
+      "club": "Fulham FC",
+      "league": "Premier League",
+      "issue": "rating_sanity",
+      "player": "Antonee Robinson",
+      "age": 29,
+      "market_value_eur": 22000000,
+      "tbg_rating": 91,
+      "expected_rating": 87,
+      "gap": 4,
+      "transfermarkt_player_id": "349701"
     },
     {
       "priority": "medium",

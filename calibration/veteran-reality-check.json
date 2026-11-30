@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T15:55:05.446Z",
+  "generated_at": "2026-11-30T16:56:37.099Z",
   "policy": {
     "version": "tbg-veteran-reality-check-v2.0",
     "minimum_age": 34,
@@ -27,12 +27,12 @@
     "principle": "TBG veteran ratings are moderated using age, position, league strength and current Transfermarkt market signal. Historic reputation may inform the core model, but extreme age, weaker current competition and low current value must constrain the final published rating."
   },
   "summary": {
-    "veteran_rows_reviewed": 288,
-    "adjusted_players": 379,
+    "veteran_rows_reviewed": 287,
+    "adjusted_players": 381,
     "elite_league_adjustments": 29,
-    "non_elite_league_adjustments": 350,
+    "non_elite_league_adjustments": 352,
     "goalkeeper_adjustments": 103,
-    "outfield_adjustments": 276,
+    "outfield_adjustments": 278,
     "maximum_reduction": -4
   },
   "adjustments": [
@@ -51,6 +51,20 @@
       "elite_league": false
     },
     {
+      "transfermarkt_id": "29241",
+      "player_name": "Thiago Silva",
+      "club": "Fluminense Football Club",
+      "competition": "BRA1",
+      "position_group": "DEF",
+      "age": 42,
+      "market_value_eur": 500000,
+      "before": 92,
+      "after": 88,
+      "adjustment": -4,
+      "reason": "veteran reality adjustment: age 42, non-elite league, outfield, low current value",
+      "elite_league": false
+    },
+    {
       "transfermarkt_id": "80562",
       "player_name": "Givanildo Vieira de Souza",
       "club": "Fluminense Football Club",
@@ -62,20 +76,6 @@
       "after": 87,
       "adjustment": -4,
       "reason": "veteran reality adjustment: age 40, non-elite league, outfield, low current value",
-      "elite_league": false
-    },
-    {
-      "transfermarkt_id": "29241",
-      "player_name": "Thiago Silva",
-      "club": "Fluminense Football Club",
-      "competition": "BRA1",
-      "position_group": "DEF",
-      "age": 41,
-      "market_value_eur": 500000,
-      "before": 91,
-      "after": 87,
-      "adjustment": -4,
-      "reason": "veteran reality adjustment: age 41, non-elite league, outfield, low current value",
       "elite_league": false
     },
     {
@@ -126,12 +126,12 @@
       "club": "Fluminense Football Club",
       "competition": "BRA1",
       "position_group": "GK",
-      "age": 45,
+      "age": 46,
       "market_value_eur": 75000,
       "before": 93,
       "after": 90,
       "adjustment": -3,
-      "reason": "veteran reality adjustment: age 45, non-elite league, GK, low current value",
+      "reason": "veteran reality adjustment: age 46, non-elite league, GK, low current value",
       "elite_league": false
     },
     {
@@ -1248,6 +1248,20 @@
       "position_group": "DEF",
       "age": 37,
       "market_value_eur": 50000,
+      "before": 88,
+      "after": 86,
+      "adjustment": -2,
+      "reason": "veteran reality adjustment: age 37, non-elite league, outfield, low current value",
+      "elite_league": false
+    },
+    {
+      "transfermarkt_id": "67920",
+      "player_name": "Paulo Henrique Chagas de Lima",
+      "club": "Fluminense Football Club",
+      "competition": "BRA1",
+      "position_group": "MID",
+      "age": 37,
+      "market_value_eur": 300000,
       "before": 88,
       "after": 86,
       "adjustment": -2,
@@ -2711,20 +2725,6 @@
       "elite_league": false
     },
     {
-      "transfermarkt_id": "67920",
-      "player_name": "Paulo Henrique Chagas de Lima",
-      "club": "Fluminense Football Club",
-      "competition": "BRA1",
-      "position_group": "MID",
-      "age": 36,
-      "market_value_eur": 300000,
-      "before": 88,
-      "after": 87,
-      "adjustment": -1,
-      "reason": "veteran reality adjustment: age 36, non-elite league, outfield, low current value",
-      "elite_league": false
-    },
-    {
       "transfermarkt_id": "103916",
       "player_name": "Rafael Cabral Barbosa",
       "club": "Real Salt Lake City",
@@ -3366,6 +3366,20 @@
       "after": 86,
       "adjustment": -1,
       "reason": "veteran reality adjustment: age 36, non-elite league, outfield, low current value",
+      "elite_league": false
+    },
+    {
+      "transfermarkt_id": "175169",
+      "player_name": "Bernard Anício Caldeira Duarte",
+      "club": "Clube Atlético Mineiro",
+      "competition": "BRA1",
+      "position_group": "ATT",
+      "age": 34,
+      "market_value_eur": 600000,
+      "before": 87,
+      "after": 86,
+      "adjustment": -1,
+      "reason": "veteran reality adjustment: age 34, non-elite league, outfield, low current value",
       "elite_league": false
     },
     {
@@ -4692,6 +4706,20 @@
       "position_group": "DEF",
       "age": 34,
       "market_value_eur": 350000,
+      "before": 87,
+      "after": 86,
+      "adjustment": -1,
+      "reason": "veteran reality adjustment: age 34, non-elite league, outfield, low current value",
+      "elite_league": false
+    },
+    {
+      "transfermarkt_id": "212209",
+      "player_name": "Renê Rodrigues Martins",
+      "club": "Fluminense Football Club",
+      "competition": "BRA1",
+      "position_group": "DEF",
+      "age": 34,
+      "market_value_eur": 400000,
       "before": 87,
       "after": 86,
       "adjustment": -1,

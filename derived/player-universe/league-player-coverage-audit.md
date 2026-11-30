@@ -1,6 +1,6 @@
 # Canonical League Player Coverage Audit
 
-Generated: 2026-11-23T15:55:16.152Z
+Generated: 2026-11-30T16:56:47.394Z
 Season: 2026-27
 
 Big Five expected: 2797

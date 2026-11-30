@@ -1,39 +1,35 @@
 # Player Change Ledger
 
-Generated: 2026-11-23T15:55:13.144Z
+Generated: 2026-11-30T16:56:44.576Z
 
-- previous players: 9224
-- current players: 9226
+- previous players: 9226
+- current players: 9228
 - new players: 2
-- rating increases: 5
-- rating decreases: 14
+- rating increases: 11
+- rating decreases: 4
 - club changes: 3
 - newly unsigned: 0
 - removed players: 0
 
 ## Changes
 
-- Gustavo Prado Alves: new player — added at Dynamo Kyiv
-- Keasse Bah: new player — added at Dynamo Kyiv
-- Ryan Roberto de Oliveira Dantas: rating change — 79 → 82 (+3)
-- Tomáš Souček: rating change — 90 → 88 (-2)
-- Alessandro Bastoni: rating change — 92 → 93 (+1)
-- Alexander Isak: rating change — 95 → 94 (-1)
-- Alisson Santana Lopes da Fonseca: rating change — 84 → 85 (+1)
-- Andriy Yarmolenko: rating change — 88 → 87 (-1)
-- Ben White: rating change — 90 → 91 (+1)
-- David Raum: rating change — 90 → 89 (-1)
-- Federico Valverde: rating change — 97 → 96 (-1)
-- Frenkie de Jong: rating change — 93 → 92 (-1)
-- Guglielmo Vicario: rating change — 90 → 89 (-1)
-- Ibrahima Konaté: rating change — 92 → 91 (-1)
-- Joelinton Cassio Apolinário de Lira: rating change — 91 → 90 (-1)
-- Justin Kluivert: rating change — 90 → 89 (-1)
-- Rafael Leão: rating change — 93 → 92 (-1)
-- Rodrigo Bentancur: rating change — 91 → 90 (-1)
-- Scott McTominay: rating change — 92 → 91 (-1)
-- Uğurcan Çakır: rating change — 90 → 89 (-1)
-- Yegor Nazaryna: rating change — 85 → 86 (+1)
-- Alan Matturro: club change — Genoa CFC → Shakhtar Donetsk
-- Gabriel Carvalho Teixeira: club change — Al-Qadsiah FC → Shakhtar Donetsk
-- Georgiy Bushchan: club change — Polissya Zhytomyr → Dynamo Kyiv
+- Leonardo de Oliveira Jance: new player — added at Fluminense Football Club
+- Luis Fernando Santos da Silva: new player — added at Fluminense Football Club
+- Vitor Fernandes Chaves Teixeira: rating change — 80 → 82 (+2)
+- Agustín Canobbio: rating change — 86 → 87 (+1)
+- Antonee Robinson: rating change — 90 → 91 (+1)
+- Bernard Anício Caldeira Duarte: rating change — 87 → 86 (-1)
+- Cauã Campos Soares: rating change — 81 → 82 (+1)
+- Ignácio da Silva Oliveira: rating change — 85 → 86 (+1)
+- Jerdy Schouten: rating change — 90 → 89 (-1)
+- John Kennedy: rating change — 85 → 86 (+1)
+- Julián Millán: rating change — 85 → 86 (+1)
+- Paulo Henrique Chagas de Lima: rating change — 87 → 86 (-1)
+- Reinier Jesus Carvalho: rating change — 84 → 85 (+1)
+- Rodrigo Castillo: rating change — 86 → 85 (-1)
+- Thiago Silva: rating change — 87 → 88 (+1)
+- Tomás Cuello: rating change — 85 → 86 (+1)
+- Vitor Eudes de Souza Costa: rating change — 84 → 85 (+1)
+- Jhonny Cardinoti Pedro: club change — Without Club → Fluminense Football Club
+- Rodrigo Castillo: club change — Without Club → Fluminense Football Club
+- Yago de Paula Ferreira: club change — Without Club → Fluminense Football Club

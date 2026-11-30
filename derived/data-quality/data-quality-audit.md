@@ -1,6 +1,6 @@
 # TBG Data Quality Audit
 
-Generated: 2026-11-23T15:55:16.696Z
+Generated: 2026-11-30T16:56:47.906Z
 
 ## Summary
 - Healthy clubs: 0/80
@@ -8,7 +8,7 @@ Generated: 2026-11-23T15:55:16.696Z
 - Critical: 0
 - First-team target met: 35/80
 - Development target met: 2/80
-- Review queue: 84
+- Review queue: 85
 
 ## Tracked prospects
 - Kees Smit: ok — AZ Alkmaar, age 20, €25m, TBG ?
@@ -49,7 +49,7 @@ Generated: 2026-11-23T15:55:16.696Z
 - Everton FC (Premier League) — health 85; 27 total, 22 senior, 5 U21 — 22/25 senior players; 5/15 U21 players; 2 ratings differ materially from value benchmark
 - Nottingham Forest (Premier League) — health 85; 32 total, 28 senior, 4 U21 — 4/15 U21 players; MID: 6/8; 2 ratings differ materially from value benchmark
 - AFC Bournemouth (Premier League) — health 85; 31 total, 23 senior, 8 U21 — 23/25 senior players; 8/15 U21 players; 1 ratings differ materially from value benchmark
-- Fulham FC (Premier League) — health 85; 24 total, 20 senior, 4 U21 — 20/25 senior players; 4/15 U21 players; 1 ratings differ materially from value benchmark
+- Fulham FC (Premier League) — health 85; 24 total, 20 senior, 4 U21 — 20/25 senior players; 4/15 U21 players; 2 ratings differ materially from value benchmark
 - Brentford FC (Premier League) — health 85; 31 total, 23 senior, 8 U21 — 23/25 senior players; 8/15 U21 players; 2 ratings differ materially from value benchmark
 - Athletic Bilbao (LaLiga) — health 85; 29 total, 27 senior, 2 U21 — 2/15 U21 players; GK: 2/3; 1 ratings differ materially from value benchmark
 - Real Sociedad (LaLiga) — health 85; 27 total, 25 senior, 2 U21 — 2/15 U21 players; GK: 2/3; 1 ratings differ materially from value benchmark
@@ -90,7 +90,7 @@ Generated: 2026-11-23T15:55:16.696Z
 - Boca Juniors (Argentina Primera División) — health 94; 37 total, 33 senior, 4 U21 — 4/15 U21 players
 - Corinthians (Brasileirão) — health 94; 33 total, 27 senior, 6 U21 — 6/15 U21 players
 - Santos FC (Brasileirão) — health 94; 36 total, 26 senior, 10 U21 — 10/15 U21 players
-- Fluminense FC (Brasileirão) — health 94; 35 total, 32 senior, 3 U21 — 3/15 U21 players
+- Fluminense FC (Brasileirão) — health 94; 37 total, 32 senior, 5 U21 — 5/15 U21 players
 - Atlético Mineiro (Brasileirão) — health 94; 34 total, 26 senior, 8 U21 — 8/15 U21 players
 - SC Internacional (Brasileirão) — health 94; 32 total, 29 senior, 3 U21 — 3/15 U21 players
 - Al Ahly SC (Egyptian Premier League) — health 94; 45 total, 39 senior, 6 U21 — 6/15 U21 players
@@ -118,6 +118,7 @@ Generated: 2026-11-23T15:55:16.696Z
 - [medium] Al-Hilal SFC: Rúben Neves (29) — rating_sanity — €25m — TBG 91
 - [medium] Real Madrid: Bernardo Silva (32) — rating_sanity — €22m — TBG 94
 - [medium] Nottingham Forest: Daniel Muñoz (30) — rating_sanity — €22m — TBG 91
+- [medium] Fulham FC: Antonee Robinson (29) — rating_sanity — €22m — TBG 91
 - [medium] Athletic Bilbao: Unai Simón (29) — rating_sanity — €22m — TBG 91
 - [medium] Trabzonspor: Mohamed Salah (34) — rating_sanity — €22m — TBG 95
 - [medium] Bayern Munich: Min-jae Kim (29) — rating_sanity — €20m — TBG 91
