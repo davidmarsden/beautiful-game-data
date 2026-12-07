@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:56:47.906Z",
+  "generated_at": "2026-12-07T16:55:19.510Z",
   "policy": {
     "version": "tbg-data-quality-audit-v1.0",
     "top_club_slots": 80,
@@ -44,7 +44,7 @@
     "healthy": 0,
     "review": 80,
     "critical": 0,
-    "first_team_target_met": 35,
+    "first_team_target_met": 34,
     "development_target_met": 2,
     "review_items": 85
   },
@@ -142,12 +142,12 @@
       "club_id": "131",
       "league": "LaLiga",
       "country": "Spain",
-      "imported_players": 30,
-      "published_players": 30,
-      "senior_players": 16,
+      "imported_players": 31,
+      "published_players": 31,
+      "senior_players": 17,
       "development_players_u21": 14,
       "depth": {
-        "ATT": 7,
+        "ATT": 8,
         "MID": 11,
         "DEF": 9,
         "GK": 3
@@ -177,7 +177,7 @@
         {
           "severity": "warning",
           "type": "senior_depth",
-          "detail": "16/25 senior players"
+          "detail": "17/25 senior players"
         },
         {
           "severity": "warning",
@@ -460,13 +460,13 @@
       "club_id": "11",
       "league": "Premier League",
       "country": "England",
-      "imported_players": 29,
-      "published_players": 29,
-      "senior_players": 25,
+      "imported_players": 28,
+      "published_players": 28,
+      "senior_players": 24,
       "development_players_u21": 4,
       "depth": {
         "MID": 8,
-        "ATT": 9,
+        "ATT": 8,
         "DEF": 8,
         "GK": 4
       },
@@ -482,9 +482,14 @@
           "market_value_eur": 25000000
         }
       ],
-      "health_score": 91,
+      "health_score": 85,
       "status": "review",
       "issues": [
+        {
+          "severity": "warning",
+          "type": "senior_depth",
+          "detail": "24/25 senior players"
+        },
         {
           "severity": "warning",
           "type": "development_depth",
@@ -1176,13 +1181,13 @@
       "club_id": "430",
       "league": "Serie A",
       "country": "Italy",
-      "imported_players": 34,
-      "published_players": 34,
-      "senior_players": 23,
+      "imported_players": 33,
+      "published_players": 33,
+      "senior_players": 22,
       "development_players_u21": 11,
       "depth": {
-        "ATT": 8,
         "GK": 4,
+        "ATT": 7,
         "DEF": 12,
         "MID": 10
       },
@@ -1196,7 +1201,7 @@
         {
           "severity": "warning",
           "type": "senior_depth",
-          "detail": "23/25 senior players"
+          "detail": "22/25 senior players"
         },
         {
           "severity": "warning",

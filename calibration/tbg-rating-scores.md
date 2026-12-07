@@ -22,15 +22,15 @@ Mohamed Salah | Trabzonspor | TR1 | ATT | 34 | 94 | 95 | 95 | world_elite | 0.3 
 Declan Rice | Arsenal FC | GB1 | MID | 27 | 94 | 95 | 95 | world_elite | 0.65 | +0.3: historic elite-market prestige; +0.15: major lifetime transfer-fee signal; +0.2: elite current market signal
 Joshua Kimmich | FC Bayern Munich | L1 | DEF | 31 | 94 | 94 | 94 | world_elite | 0.73 | +0.18: historic high-level market prestige; +0.3: centurion international prestige; +0.25: form is temporary, class is permanent safeguard
 Moisés Caicedo | Chelsea FC | GB1 | DEF | 24 | 93 | 94 | 94 | world_elite | 1 | +0.3: historic elite-market prestige; +0.2: major international experience; +0.15: major lifetime transfer-fee signal; +0.2: elite current market signal; +0.15: early-prime high-ceiling trajectory
-Phil Foden | Manchester City | GB1 | MID | 26 | 94 | 94 | 94 | world_elite | 0.45 | +0.45: historic world-superstar prestige
 Vítor Machado Ferreira | Paris Saint-Germain | FR1 | DEF | 26 | 94 | 94 | 94 | world_elite | 0.6 | +0.3: historic elite-market prestige; +0.1: established international experience; +0.2: elite current market signal
 Bruno Fernandes | Manchester United | GB1 | MID | 32 | 94 | 94 | 94 | world_elite | 0.6 | +0.18: historic high-level market prestige; +0.2: major international experience; +0.15: major lifetime transfer-fee signal; +0.25: form is temporary, class is permanent safeguard; -0.18: diminishing-returns prestige taper
 Florian Wirtz | Liverpool FC | GB1 | MID | 23 | 93 | 94 | 94 | world_elite | 0.7 | +0.3: historic elite-market prestige; +0.1: established international experience; +0.15: major lifetime transfer-fee signal; +0.15: early-prime high-ceiling trajectory
 Alexander Isak | Liverpool FC | GB1 | ATT | 27 | 93 | 94 | 94 | world_elite | 0.75 | +0.3: historic elite-market prestige; +0.2: major international experience; +0.25: elite lifetime transfer-fee signal
 Cole Palmer | Chelsea FC | GB1 | MID | 24 | 93 | 94 | 94 | world_elite | 0.65 | +0.3: historic elite-market prestige; +0.2: elite current market signal; +0.15: early-prime high-ceiling trajectory
 Achraf Hakimi | Paris Saint-Germain | FR1 | DEF | 28 | 93 | 94 | 94 | world_elite | 0.63 | +0.18: historic high-level market prestige; +0.3: centurion international prestige; +0.15: major lifetime transfer-fee signal
-Lautaro Martínez | Inter Milan | IT1 | ATT | 28 | 94 | 94 | 94 | world_elite | 0.5 | +0.3: historic elite-market prestige; +0.2: major international experience
+Phil Foden | Manchester City | GB1 | MID | 26 | 94 | 94 | 94 | world_elite | 0.45 | +0.45: historic world-superstar prestige
 Jamal Musiala | FC Bayern Munich | L1 | MID | 23 | 93 | 94 | 94 | world_elite | 0.45 | +0.3: historic elite-market prestige; +0.15: early-prime high-ceiling trajectory
+Lautaro Martínez | Inter Milan | IT1 | ATT | 29 | 94 | 94 | 94 | world_elite | 0.3 | +0.3: historic elite-market prestige
 Bernardo Silva | Real Madrid | ES1 | MID | 32 | 93 | 94 | 94 | world_elite | 0.6 | +0.3: historic elite-market prestige; +0.3: centurion international prestige; +0.25: form is temporary, class is permanent safeguard; -0.25: diminishing-returns prestige taper
 Trent Alexander-Arnold | Real Madrid | ES1 | DEF | 28 | 93 | 94 | 94 | world_elite | 0.4 | +0.3: historic elite-market prestige; +0.1: established international experience
 Alexis Mac Allister | Liverpool FC | GB1 | MID | 27 | 93 | 94 | 94 | world_elite | 0.4 | +0.3: historic elite-market prestige; +0.1: established international experience

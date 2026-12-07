@@ -1,6 +1,6 @@
 # Veteran Reality Check
 
-Generated: 2026-11-30T16:56:37.099Z
+Generated: 2026-12-07T16:55:08.178Z
 
 - Adjusted players: 381
 - Elite-league adjustments: 29

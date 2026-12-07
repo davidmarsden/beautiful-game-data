@@ -1,6 +1,6 @@
 # Canonical League Player Coverage Audit
 
-Generated: 2026-11-30T16:56:47.394Z
+Generated: 2026-12-07T16:55:18.962Z
 Season: 2026-27
 
 Big Five expected: 2797
@@ -12,12 +12,12 @@ Metadata errors: 91 false positives, 69 false negatives
 ## Leagues
 
 ### Premier League
-- Players: 593/593 imported (100%), 593 published
+- Players: 592/593 imported (99.8%), 592 published
 - Clubs: 20 complete, 0 thin, 0 missing
-- Ratings: 543 rated 84+, 407 rated 87+, 137 rated 90+
+- Ratings: 542 rated 84+, 406 rated 87+, 136 rated 90+
 - Metadata: 3 players wrongly labelled as league members; 24 canonical players carrying other/stale league metadata
 - Status: strong
-- Club coverage: Fulham FC 24/24 (complete), Newcastle United 25/25 (complete), Aston Villa 26/26 (complete), Everton FC 27/27 (complete), Leeds United 27/27 (complete), Sunderland AFC 27/27 (complete), Crystal Palace 28/28 (complete), Arsenal FC 29/29 (complete), Coventry City 29/29 (complete), Liverpool FC 29/29 (complete), Manchester City 29/29 (complete), AFC Bournemouth 31/31 (complete), Brentford FC 31/31 (complete), Ipswich Town 31/31 (complete), Tottenham Hotspur 31/31 (complete), Hull City 32/32 (complete), Nottingham Forest 32/32 (complete), Brighton & Hove Albion 33/33 (complete), Manchester United 33/33 (complete), Chelsea FC 39/39 (complete)
+- Club coverage: Fulham FC 24/24 (complete), Newcastle United 25/25 (complete), Aston Villa 26/26 (complete), Everton FC 27/27 (complete), Leeds United 27/27 (complete), Sunderland AFC 27/27 (complete), Arsenal FC 28/28 (complete), Crystal Palace 28/28 (complete), Coventry City 29/29 (complete), Liverpool FC 29/29 (complete), Manchester City 29/29 (complete), AFC Bournemouth 31/31 (complete), Brentford FC 31/31 (complete), Ipswich Town 31/31 (complete), Tottenham Hotspur 31/31 (complete), Hull City 32/32 (complete), Nottingham Forest 32/32 (complete), Brighton & Hove Albion 33/33 (complete), Manchester United 33/33 (complete), Chelsea FC 39/39 (complete)
 - Wrongly tagged clubs: FC Ararat-Armenia, FC Noah Yerevan
 
 ### Ligue 1
@@ -38,19 +38,19 @@ Metadata errors: 91 false positives, 69 false negatives
 - Club coverage: Bayern Munich 26/26 (complete), Hamburger SV 26/26 (complete), Borussia Dortmund 29/29 (complete), SC Freiburg 29/29 (complete), 1. FC Köln 31/31 (complete), Eintracht Frankfurt 31/31 (complete), SV 07 Elversberg 31/31 (complete), 1.FC Union Berlin 32/32 (complete), 1.FSV Mainz 05 32/32 (complete), Borussia Mönchengladbach 32/32 (complete), SC Paderborn 07 33/33 (complete), SV Werder Bremen 33/33 (complete), TSG 1899 Hoffenheim 33/33 (complete), FC Augsburg 34/34 (complete), RB Leipzig 35/35 (complete), VfB Stuttgart 36/36 (complete), Bayer 04 Leverkusen 37/37 (complete), FC Schalke 04 37/37 (complete)
 - Wrongly tagged clubs: Red Bull Salzburg, SK Sturm Graz, TSV Hartberg
 
-### LaLiga
-- Players: 548/516 imported (106.2%), 548 published
-- Clubs: 20 complete, 0 thin, 0 missing
-- Ratings: 429 rated 84+, 194 rated 87+, 57 rated 90+
-- Metadata: 0 players wrongly labelled as league members; 9 canonical players carrying other/stale league metadata
-- Status: strong
-- Club coverage: Racing Santander 21/21 (complete), CA Osasuna 23/23 (complete), Rayo Vallecano 23/23 (complete), Atlético de Madrid 25/25 (complete), Getafe CF 25/25 (complete), Villarreal CF 25/25 (complete), Celta de Vigo 26/26 (complete), Real Betis Balompié 26/26 (complete), Elche CF 27/27 (complete), Real Sociedad 27/27 (complete), Sevilla FC 27/27 (complete), Real Madrid 28/28 (complete), Málaga CF 29/29 (complete), Athletic Bilbao 30/30 (complete), FC Barcelona 30/30 (complete), RCD Espanyol Barcelona 30/30 (complete), Deportivo Alavés 31/31 (complete), Levante UD 31/31 (complete), Valencia CF 31/31 (complete), Deportivo A Coruña 33/33 (complete)
-
 ### Serie A
 - Players: 694/652 imported (106.4%), 694 published
 - Clubs: 20 complete, 0 thin, 0 missing
 - Ratings: 514 rated 84+, 238 rated 87+, 46 rated 90+
 - Metadata: 0 players wrongly labelled as league members; 17 canonical players carrying other/stale league metadata
 - Status: strong
-- Club coverage: Inter Milan 26/26 (complete), AS Roma 29/29 (complete), Atalanta BC 29/29 (complete), AC Milan 31/31 (complete), Bologna FC 1909 31/31 (complete), Juventus FC 31/31 (complete), AC Monza 33/33 (complete), SS Lazio 33/33 (complete), US Lecce 33/33 (complete), Genoa CFC 34/34 (complete), Parma Calcio 1913 34/34 (complete), Udinese Calcio 34/34 (complete), ACF Fiorentina 35/35 (complete), Frosinone Calcio 35/35 (complete), Torino FC 35/35 (complete), SSC Napoli 38/38 (complete), Cagliari Calcio 39/39 (complete), Como 1907 40/40 (complete), Venezia FC 46/46 (complete), US Sassuolo 48/48 (complete)
+- Club coverage: Inter Milan 26/26 (complete), AS Roma 29/29 (complete), Atalanta BC 29/29 (complete), AC Milan 31/31 (complete), Bologna FC 1909 31/31 (complete), Juventus FC 31/31 (complete), AC Monza 33/33 (complete), SS Lazio 33/33 (complete), US Lecce 33/33 (complete), ACF Fiorentina 34/34 (complete), Genoa CFC 34/34 (complete), Parma Calcio 1913 34/34 (complete), Udinese Calcio 34/34 (complete), Frosinone Calcio 35/35 (complete), Torino FC 35/35 (complete), SSC Napoli 38/38 (complete), Cagliari Calcio 39/39 (complete), Como 1907 41/41 (complete), Venezia FC 46/46 (complete), US Sassuolo 48/48 (complete)
+
+### LaLiga
+- Players: 549/516 imported (106.4%), 549 published
+- Clubs: 20 complete, 0 thin, 0 missing
+- Ratings: 430 rated 84+, 195 rated 87+, 58 rated 90+
+- Metadata: 0 players wrongly labelled as league members; 9 canonical players carrying other/stale league metadata
+- Status: strong
+- Club coverage: Racing Santander 21/21 (complete), CA Osasuna 23/23 (complete), Rayo Vallecano 23/23 (complete), Atlético de Madrid 25/25 (complete), Getafe CF 25/25 (complete), Villarreal CF 25/25 (complete), Celta de Vigo 26/26 (complete), Real Betis Balompié 26/26 (complete), Elche CF 27/27 (complete), Real Sociedad 27/27 (complete), Sevilla FC 27/27 (complete), Real Madrid 28/28 (complete), Málaga CF 29/29 (complete), Athletic Bilbao 30/30 (complete), RCD Espanyol Barcelona 30/30 (complete), Deportivo Alavés 31/31 (complete), FC Barcelona 31/31 (complete), Levante UD 31/31 (complete), Valencia CF 31/31 (complete), Deportivo A Coruña 33/33 (complete)
 

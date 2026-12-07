@@ -1,12 +1,12 @@
 # TBG Data Quality Audit
 
-Generated: 2026-11-30T16:56:47.906Z
+Generated: 2026-12-07T16:55:19.510Z
 
 ## Summary
 - Healthy clubs: 0/80
 - Review: 80
 - Critical: 0
-- First-team target met: 35/80
+- First-team target met: 34/80
 - Development target met: 2/80
 - Review queue: 85
 
@@ -37,8 +37,9 @@ Generated: 2026-11-30T16:56:47.906Z
 - Club Brugge KV (Belgian Pro League) — health 82; 26 total, 14 senior, 12 U21 — 14/25 senior players; 12/15 U21 players; DEF: 7/8
 - Ajax Amsterdam (Eredivisie) — health 82; 29 total, 20 senior, 9 U21 — 20/25 senior players; 9/15 U21 players; MID: 7/8
 - Celtic FC (Scottish Premiership) — health 82; 29 total, 27 senior, 2 U21 — 2/15 U21 players; GK: 2/3; MID: 7/8
-- FC Barcelona (LaLiga) — health 85; 30 total, 16 senior, 14 U21 — 16/25 senior players; 14/15 U21 players; 2 ratings differ materially from value benchmark
+- FC Barcelona (LaLiga) — health 85; 31 total, 17 senior, 14 U21 — 17/25 senior players; 14/15 U21 players; 2 ratings differ materially from value benchmark
 - Bayern Munich (Bundesliga) — health 85; 26 total, 21 senior, 5 U21 — 21/25 senior players; 5/15 U21 players; 5 ratings differ materially from value benchmark
+- Arsenal FC (Premier League) — health 85; 28 total, 24 senior, 4 U21 — 24/25 senior players; 4/15 U21 players; 1 ratings differ materially from value benchmark
 - Manchester United (Premier League) — health 85; 33 total, 23 senior, 10 U21 — 23/25 senior players; 10/15 U21 players; 3 ratings differ materially from value benchmark
 - Juventus FC (Serie A) — health 85; 31 total, 28 senior, 3 U21 — 3/15 U21 players; MID: 7/8; 2 ratings differ materially from value benchmark
 - AC Milan (Serie A) — health 85; 31 total, 23 senior, 8 U21 — 23/25 senior players; 8/15 U21 players; 3 ratings differ materially from value benchmark
@@ -59,7 +60,7 @@ Generated: 2026-11-30T16:56:47.906Z
 - Borussia Dortmund (Bundesliga) — health 88; 29 total, 18 senior, 11 U21 — 18/25 senior players; 11/15 U21 players
 - Tottenham Hotspur (Premier League) — health 88; 31 total, 23 senior, 8 U21 — 23/25 senior players; 8/15 U21 players
 - Bayer 04 Leverkusen (Bundesliga) — health 88; 36 total, 22 senior, 14 U21 — 22/25 senior players; 14/15 U21 players
-- ACF Fiorentina (Serie A) — health 88; 34 total, 23 senior, 11 U21 — 23/25 senior players; 11/15 U21 players
+- ACF Fiorentina (Serie A) — health 88; 33 total, 22 senior, 11 U21 — 22/25 senior players; 11/15 U21 players
 - Bologna FC 1909 (Serie A) — health 88; 31 total, 27 senior, 4 U21 — 4/15 U21 players; MID: 7/8
 - Stade Rennais FC (Ligue 1) — health 88; 30 total, 22 senior, 8 U21 — 22/25 senior players; 8/15 U21 players
 - Leeds United (Premier League) — health 88; 27 total, 27 senior, 0 U21 — 0/15 U21 players; MID: 6/8
@@ -70,7 +71,6 @@ Generated: 2026-11-30T16:56:47.906Z
 - Olympiacos Piraeus (Super League Greece) — health 88; 30 total, 25 senior, 5 U21 — 5/15 U21 players; DEF: 7/8
 - River Plate (Argentina Primera División) — health 88; 37 total, 26 senior, 11 U21 — 11/15 U21 players; GK: 2/3
 - Club Nacional (Uruguay Primera División) — health 88; 33 total, 24 senior, 9 U21 — 24/25 senior players; 9/15 U21 players
-- Arsenal FC (Premier League) — health 91; 29 total, 25 senior, 4 U21 — 4/15 U21 players; 1 ratings differ materially from value benchmark
 - RB Leipzig (Bundesliga) — health 91; 35 total, 20 senior, 15 U21 — 20/25 senior players; 1 ratings differ materially from value benchmark
 - SSC Napoli (Serie A) — health 91; 38 total, 36 senior, 2 U21 — 2/15 U21 players; 2 ratings differ materially from value benchmark
 - Fenerbahce (Süper Lig) — health 91; 44 total, 36 senior, 8 U21 — 8/15 U21 players; 3 ratings differ materially from value benchmark

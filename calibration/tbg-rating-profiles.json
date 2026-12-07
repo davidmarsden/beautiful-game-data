@@ -1437,77 +1437,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00406635",
-    "transfermarkt_id": "406635",
-    "player_name": "Phil Foden",
-    "transfermarkt_name": "Phil Foden",
-    "club_name": "Manchester City",
-    "current_competition_code": "GB1",
-    "position": "Attacking Midfield",
-    "position_group": "MID",
-    "age": 26,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 93.88,
-      "base_smw_equivalent_rating": 94,
-      "ability_component": 0,
-      "prestige_component": 0.45,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0.45,
-      "underlying_ability_raw": 94.33,
-      "underlying_ability_rating": 94,
-      "explanation": {
-        "market_value_eur": 70000000,
-        "highest_market_value_eur": 150000000,
-        "previous_market_value_eur": 80000000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 0,
-        "age": 26,
-        "reasons": [
-          "+0.45: historic world-superstar prestige"
-        ],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [
-            "+0.45: historic world-superstar prestige"
-          ],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 94,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 94,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00487469",
     "transfermarkt_id": "487469",
     "player_name": "Vítor Machado Ferreira",
@@ -1969,44 +1898,42 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00406625",
-    "transfermarkt_id": "406625",
-    "player_name": "Lautaro Martínez",
-    "transfermarkt_name": "Lautaro Martínez",
-    "club_name": "Inter Milan",
-    "current_competition_code": "IT1",
-    "position": "Centre-Forward",
-    "position_group": "ATT",
-    "age": 28,
+    "tbg_player_id": "tbg-tm-00406635",
+    "transfermarkt_id": "406635",
+    "player_name": "Phil Foden",
+    "transfermarkt_name": "Phil Foden",
+    "club_name": "Manchester City",
+    "current_competition_code": "GB1",
+    "position": "Attacking Midfield",
+    "position_group": "MID",
+    "age": 26,
     "ability": {
       "model_version": "tbg-v3-sticky-ability-fluid-form",
       "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 93.51,
+      "base_smw_equivalent_raw": 93.53,
       "base_smw_equivalent_rating": 94,
       "ability_component": 0,
-      "prestige_component": 0.5,
+      "prestige_component": 0.45,
       "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0.5,
-      "underlying_ability_raw": 94.01,
+      "total_sticky_adjustment": 0.45,
+      "underlying_ability_raw": 93.98,
       "underlying_ability_rating": 94,
       "explanation": {
-        "market_value_eur": 85000000,
-        "highest_market_value_eur": 110000000,
-        "previous_market_value_eur": 85000000,
-        "international_caps": 84,
-        "international_goals": 40,
-        "total_transfer_fees_eur": 25000000,
-        "age": 28,
+        "market_value_eur": 65000000,
+        "highest_market_value_eur": 150000000,
+        "previous_market_value_eur": 70000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 0,
+        "age": 26,
         "reasons": [
-          "+0.3: historic elite-market prestige",
-          "+0.2: major international experience"
+          "+0.45: historic world-superstar prestige"
         ],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
           "class_retention_adjustment": [],
           "prestige_adjustment": [
-            "+0.3: historic elite-market prestige",
-            "+0.2: major international experience"
+            "+0.45: historic world-superstar prestige"
           ],
           "current_ability_caution": [],
           "other_adjustment": []
@@ -2078,6 +2005,77 @@
           "elite_trajectory_adjustment": [
             "+0.15: early-prime high-ceiling trajectory"
           ],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [
+            "+0.3: historic elite-market prestige"
+          ],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 94,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 94,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00406625",
+    "transfermarkt_id": "406625",
+    "player_name": "Lautaro Martínez",
+    "transfermarkt_name": "Lautaro Martínez",
+    "club_name": "Inter Milan",
+    "current_competition_code": "IT1",
+    "position": "Centre-Forward",
+    "position_group": "ATT",
+    "age": 29,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 93.57,
+      "base_smw_equivalent_rating": 94,
+      "ability_component": 0,
+      "prestige_component": 0.3,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0.3,
+      "underlying_ability_raw": 93.87,
+      "underlying_ability_rating": 94,
+      "explanation": {
+        "market_value_eur": 85000000,
+        "highest_market_value_eur": 110000000,
+        "previous_market_value_eur": 85000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 25000000,
+        "age": 29,
+        "reasons": [
+          "+0.3: historic elite-market prestige"
+        ],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
           "class_retention_adjustment": [],
           "prestige_adjustment": [
             "+0.3: historic elite-market prestige"
@@ -16946,6 +16944,77 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-00369316",
+    "transfermarkt_id": "369316",
+    "player_name": "Ferdi Kadıoğlu",
+    "transfermarkt_name": "Ferdi Kadıoğlu",
+    "club_name": "Brighton & Hove Albion",
+    "current_competition_code": "GB1",
+    "position": "Left-Back",
+    "position_group": "DEF",
+    "age": 27,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 90.25,
+      "base_smw_equivalent_rating": 90,
+      "ability_component": 0,
+      "prestige_component": 0.1,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0.1,
+      "underlying_ability_raw": 90.35,
+      "underlying_ability_rating": 90,
+      "explanation": {
+        "market_value_eur": 40000000,
+        "highest_market_value_eur": 40000000,
+        "previous_market_value_eur": 35000000,
+        "international_caps": 35,
+        "international_goals": 2,
+        "total_transfer_fees_eur": 34400000,
+        "age": 27,
+        "reasons": [
+          "+0.1: established international experience"
+        ],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [
+            "+0.1: established international experience"
+          ],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 90,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 90,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-00333241",
     "transfermarkt_id": "333241",
     "player_name": "Joelinton Cassio Apolinário de Lira",
@@ -19635,79 +19704,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00363205",
-    "transfermarkt_id": "363205",
-    "player_name": "Gabriel Jesus",
-    "transfermarkt_name": "Gabriel Jesus",
-    "club_name": "Arsenal FC",
-    "current_competition_code": "GB1",
-    "position": "Centre-Forward",
-    "position_group": "ATT",
-    "age": 29,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 89.78,
-      "base_smw_equivalent_rating": 90,
-      "ability_component": 0,
-      "prestige_component": 0.33,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0.33,
-      "underlying_ability_raw": 90.11,
-      "underlying_ability_rating": 90,
-      "explanation": {
-        "market_value_eur": 17000000,
-        "highest_market_value_eur": 80000000,
-        "previous_market_value_eur": 20000000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 84000000,
-        "age": 29,
-        "reasons": [
-          "+0.18: historic high-level market prestige",
-          "+0.15: major lifetime transfer-fee signal"
-        ],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [
-            "+0.18: historic high-level market prestige",
-            "+0.15: major lifetime transfer-fee signal"
-          ],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 90,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 90,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00702869",
     "transfermarkt_id": "702869",
     "player_name": "Ismael Saibari",
@@ -19814,6 +19810,79 @@
           "elite_trajectory_adjustment": [],
           "class_retention_adjustment": [],
           "prestige_adjustment": [
+            "+0.15: major lifetime transfer-fee signal"
+          ],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 90,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 90,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00363205",
+    "transfermarkt_id": "363205",
+    "player_name": "Gabriel Jesus",
+    "transfermarkt_name": "Gabriel Jesus",
+    "club_name": "FC Barcelona",
+    "current_competition_code": "ES1",
+    "position": "Centre-Forward",
+    "position_group": "ATT",
+    "age": 29,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 89.76,
+      "base_smw_equivalent_rating": 90,
+      "ability_component": 0,
+      "prestige_component": 0.33,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0.33,
+      "underlying_ability_raw": 90.09,
+      "underlying_ability_rating": 90,
+      "explanation": {
+        "market_value_eur": 17000000,
+        "highest_market_value_eur": 80000000,
+        "previous_market_value_eur": 20000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 94000000,
+        "age": 29,
+        "reasons": [
+          "+0.18: historic high-level market prestige",
+          "+0.15: major lifetime transfer-fee signal"
+        ],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [
+            "+0.18: historic high-level market prestige",
             "+0.15: major lifetime transfer-fee signal"
           ],
           "current_ability_caution": [],
@@ -23880,6 +23949,77 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-00364135",
+    "transfermarkt_id": "364135",
+    "player_name": "Moise Kean",
+    "transfermarkt_name": "Moise Kean",
+    "club_name": "Como 1907",
+    "current_competition_code": "IT1",
+    "position": "Centre-Forward",
+    "position_group": "ATT",
+    "age": 26,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 89.64,
+      "base_smw_equivalent_rating": 90,
+      "ability_component": 0,
+      "prestige_component": 0.15,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0.15,
+      "underlying_ability_raw": 89.79,
+      "underlying_ability_rating": 90,
+      "explanation": {
+        "market_value_eur": 32000000,
+        "highest_market_value_eur": 50000000,
+        "previous_market_value_eur": 40000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 84000000,
+        "age": 26,
+        "reasons": [
+          "+0.15: major lifetime transfer-fee signal"
+        ],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [
+            "+0.15: major lifetime transfer-fee signal"
+          ],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 90,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 90,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-00048015",
     "transfermarkt_id": "48015",
     "player_name": "Lukas Hradecky",
@@ -24254,81 +24394,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00087859",
-    "transfermarkt_id": "87859",
-    "player_name": "Nahuel Guzmán",
-    "transfermarkt_name": "Nahuel Guzmán",
-    "club_name": "Tigres UANL",
-    "current_competition_code": "MEXA",
-    "position": "Goalkeeper",
-    "position_group": "GK",
-    "age": 40,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 89.82,
-      "base_smw_equivalent_rating": 90,
-      "ability_component": -0.05,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": -0.05,
-      "underlying_ability_raw": 87,
-      "underlying_ability_rating": 87,
-      "explanation": {
-        "market_value_eur": 200000,
-        "highest_market_value_eur": 3000000,
-        "previous_market_value_eur": 250000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 2200000,
-        "age": 40,
-        "reasons": [
-          "-0.15: late-career low-market ability caution",
-          "+0.1: goalkeeper longevity stability"
-        ],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [
-            "-0.15: late-career low-market ability caution"
-          ],
-          "other_adjustment": [
-            "+0.1: goalkeeper longevity stability"
-          ]
-        }
-      },
-      "veteran_reality_check": true
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 87,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 87,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00745200",
     "transfermarkt_id": "745200",
     "player_name": "Maghnes Akliouche",
@@ -24463,6 +24528,81 @@
         "note": "Neutral default. Match engine owns fluid state before each fixture."
       },
       "effective_match_rating": 90,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00087859",
+    "transfermarkt_id": "87859",
+    "player_name": "Nahuel Guzmán",
+    "transfermarkt_name": "Nahuel Guzmán",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Goalkeeper",
+    "position_group": "GK",
+    "age": 40,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 89.8,
+      "base_smw_equivalent_rating": 90,
+      "ability_component": -0.05,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": -0.05,
+      "underlying_ability_raw": 87,
+      "underlying_ability_rating": 87,
+      "explanation": {
+        "market_value_eur": 175000,
+        "highest_market_value_eur": 3000000,
+        "previous_market_value_eur": 200000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 2200000,
+        "age": 40,
+        "reasons": [
+          "-0.15: late-career low-market ability caution",
+          "+0.1: goalkeeper longevity stability"
+        ],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [
+            "-0.15: late-career low-market ability caution"
+          ],
+          "other_adjustment": [
+            "+0.1: goalkeeper longevity stability"
+          ]
+        }
+      },
+      "veteran_reality_check": true
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 87,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 87,
       "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
     }
   },
@@ -25990,73 +26130,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00364135",
-    "transfermarkt_id": "364135",
-    "player_name": "Moise Kean",
-    "transfermarkt_name": "Moise Kean",
-    "club_name": "ACF Fiorentina",
-    "current_competition_code": "IT1",
-    "position": "Centre-Forward",
-    "position_group": "ATT",
-    "age": 26,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 89.65,
-      "base_smw_equivalent_rating": 90,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 89.65,
-      "underlying_ability_rating": 90,
-      "explanation": {
-        "market_value_eur": 32000000,
-        "highest_market_value_eur": 50000000,
-        "previous_market_value_eur": 40000000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 79000000,
-        "age": 26,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 90,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 90,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00395516",
     "transfermarkt_id": "395516",
     "player_name": "Moussa Diaby",
@@ -26447,77 +26520,6 @@
           "elite_trajectory_adjustment": [],
           "class_retention_adjustment": [],
           "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 90,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 90,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-00369316",
-    "transfermarkt_id": "369316",
-    "player_name": "Ferdi Kadıoğlu",
-    "transfermarkt_name": "Ferdi Kadıoğlu",
-    "club_name": "Brighton & Hove Albion",
-    "current_competition_code": "GB1",
-    "position": "Left-Back",
-    "position_group": "DEF",
-    "age": 26,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 89.52,
-      "base_smw_equivalent_rating": 90,
-      "ability_component": 0,
-      "prestige_component": 0.1,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0.1,
-      "underlying_ability_raw": 89.62,
-      "underlying_ability_rating": 90,
-      "explanation": {
-        "market_value_eur": 35000000,
-        "highest_market_value_eur": 35000000,
-        "previous_market_value_eur": 30000000,
-        "international_caps": 32,
-        "international_goals": 2,
-        "total_transfer_fees_eur": 34400000,
-        "age": 26,
-        "reasons": [
-          "+0.1: established international experience"
-        ],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [
-            "+0.1: established international experience"
-          ],
           "current_ability_caution": [],
           "other_adjustment": []
         }
@@ -65666,77 +65668,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00334042",
-    "transfermarkt_id": "334042",
-    "player_name": "Orbelín Pineda",
-    "transfermarkt_name": "Orbelín Pineda",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Central Midfield",
-    "position_group": "MID",
-    "age": 30,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 87.85,
-      "base_smw_equivalent_rating": 88,
-      "ability_component": 0,
-      "prestige_component": 0.2,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0.2,
-      "underlying_ability_raw": 88.05,
-      "underlying_ability_rating": 88,
-      "explanation": {
-        "market_value_eur": 7000000,
-        "highest_market_value_eur": 9000000,
-        "previous_market_value_eur": 7000000,
-        "international_caps": 94,
-        "international_goals": 12,
-        "total_transfer_fees_eur": 30560000,
-        "age": 30,
-        "reasons": [
-          "+0.2: major international experience"
-        ],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [
-            "+0.2: major international experience"
-          ],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 88,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 88,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00061814",
     "transfermarkt_id": "61814",
     "player_name": "David Button",
@@ -68320,6 +68251,77 @@
           "other_adjustment": [
             "+0.1: goalkeeper longevity stability"
           ]
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 88,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 88,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00334042",
+    "transfermarkt_id": "334042",
+    "player_name": "Orbelín Pineda",
+    "transfermarkt_name": "Orbelín Pineda",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Central Midfield",
+    "position_group": "MID",
+    "age": 30,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 87.78,
+      "base_smw_equivalent_rating": 88,
+      "ability_component": 0,
+      "prestige_component": 0.2,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0.2,
+      "underlying_ability_raw": 87.98,
+      "underlying_ability_rating": 88,
+      "explanation": {
+        "market_value_eur": 6500000,
+        "highest_market_value_eur": 9000000,
+        "previous_market_value_eur": 7000000,
+        "international_caps": 97,
+        "international_goals": 12,
+        "total_transfer_fees_eur": 30560000,
+        "age": 30,
+        "reasons": [
+          "+0.2: major international experience"
+        ],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [
+            "+0.2: major international experience"
+          ],
+          "current_ability_caution": [],
+          "other_adjustment": []
         }
       }
     },
@@ -77957,77 +77959,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00189441",
-    "transfermarkt_id": "189441",
-    "player_name": "Lucas Ocampos",
-    "transfermarkt_name": "Lucas Ocampos",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Left Winger",
-    "position_group": "ATT",
-    "age": 32,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 87.88,
-      "base_smw_equivalent_rating": 88,
-      "ability_component": -0.15,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": -0.15,
-      "underlying_ability_raw": 87.73,
-      "underlying_ability_rating": 88,
-      "explanation": {
-        "market_value_eur": 4000000,
-        "highest_market_value_eur": 50000000,
-        "previous_market_value_eur": 4500000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 47250000,
-        "age": 32,
-        "reasons": [
-          "-0.15: large fall from peak current-ability caution"
-        ],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [
-            "-0.15: large fall from peak current-ability caution"
-          ],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 88,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 88,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00354145",
     "transfermarkt_id": "354145",
     "player_name": "Jorge Carrascal",
@@ -83495,6 +83426,77 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-00189441",
+    "transfermarkt_id": "189441",
+    "player_name": "Lucas Ocampos",
+    "transfermarkt_name": "Lucas Ocampos",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Left Winger",
+    "position_group": "ATT",
+    "age": 32,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 87.75,
+      "base_smw_equivalent_rating": 88,
+      "ability_component": -0.15,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": -0.15,
+      "underlying_ability_raw": 87.6,
+      "underlying_ability_rating": 88,
+      "explanation": {
+        "market_value_eur": 3500000,
+        "highest_market_value_eur": 50000000,
+        "previous_market_value_eur": 4000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 47250000,
+        "age": 32,
+        "reasons": [
+          "-0.15: large fall from peak current-ability caution"
+        ],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [
+            "-0.15: large fall from peak current-ability caution"
+          ],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 88,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 88,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-00166591",
     "transfermarkt_id": "166591",
     "player_name": "Rodrigo Rey",
@@ -85069,81 +85071,6 @@
             "-0.15: late-career low-market ability caution"
           ],
           "other_adjustment": []
-        }
-      },
-      "veteran_reality_check": true
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 87,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 87,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-00105888",
-    "transfermarkt_id": "105888",
-    "player_name": "Esteban Andrada",
-    "transfermarkt_name": "Esteban Andrada",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Goalkeeper",
-    "position_group": "GK",
-    "age": 35,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 87.62,
-      "base_smw_equivalent_rating": 88,
-      "ability_component": -0.05,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": -0.05,
-      "underlying_ability_raw": 87,
-      "underlying_ability_rating": 87,
-      "explanation": {
-        "market_value_eur": 200000,
-        "highest_market_value_eur": 10000000,
-        "previous_market_value_eur": 400000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 10000000,
-        "age": 35,
-        "reasons": [
-          "-0.15: late-career low-market ability caution",
-          "+0.1: goalkeeper longevity stability"
-        ],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [
-            "-0.15: late-career low-market ability caution"
-          ],
-          "other_adjustment": [
-            "+0.1: goalkeeper longevity stability"
-          ]
         }
       },
       "veteran_reality_check": true
@@ -87525,6 +87452,81 @@
             "-0.15: late-career low-market ability caution"
           ],
           "other_adjustment": []
+        }
+      },
+      "veteran_reality_check": true
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 87,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 87,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00105888",
+    "transfermarkt_id": "105888",
+    "player_name": "Esteban Andrada",
+    "transfermarkt_name": "Esteban Andrada",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Goalkeeper",
+    "position_group": "GK",
+    "age": 35,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 87.56,
+      "base_smw_equivalent_rating": 88,
+      "ability_component": -0.05,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": -0.05,
+      "underlying_ability_raw": 87,
+      "underlying_ability_rating": 87,
+      "explanation": {
+        "market_value_eur": 150000,
+        "highest_market_value_eur": 10000000,
+        "previous_market_value_eur": 200000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 10000000,
+        "age": 35,
+        "reasons": [
+          "-0.15: late-career low-market ability caution",
+          "+0.1: goalkeeper longevity stability"
+        ],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [
+            "-0.15: late-career low-market ability caution"
+          ],
+          "other_adjustment": [
+            "+0.1: goalkeeper longevity stability"
+          ]
         }
       },
       "veteran_reality_check": true
@@ -99847,7 +99849,7 @@
     "transfermarkt_id": "466268",
     "player_name": "Juan Brunetta",
     "transfermarkt_name": "Juan Brunetta",
-    "club_name": "club_7055",
+    "club_name": "Tigres UANL",
     "current_competition_code": "MEXA",
     "position": "Attacking Midfield",
     "position_group": "MID",
@@ -101466,73 +101468,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00125165",
-    "transfermarkt_id": "125165",
-    "player_name": "Jesús Corona",
-    "transfermarkt_name": "Jesús Corona",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Right Winger",
-    "position_group": "ATT",
-    "age": 33,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 87.2,
-      "base_smw_equivalent_rating": 87,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 87.2,
-      "underlying_ability_rating": 87,
-      "explanation": {
-        "market_value_eur": 1500000,
-        "highest_market_value_eur": 30000000,
-        "previous_market_value_eur": 1800000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 20500000,
-        "age": 33,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 87,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 87,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00235052",
     "transfermarkt_id": "235052",
     "player_name": "Abderrazak Hamdallah",
@@ -102574,78 +102509,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00264133",
-    "transfermarkt_id": "264133",
-    "player_name": "Luis Reyes",
-    "transfermarkt_name": "Luis Reyes",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Left-Back",
-    "position_group": "DEF",
-    "age": 35,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 87.32,
-      "base_smw_equivalent_rating": 87,
-      "ability_component": -0.15,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": -0.15,
-      "underlying_ability_raw": 86,
-      "underlying_ability_rating": 86,
-      "explanation": {
-        "market_value_eur": 450000,
-        "highest_market_value_eur": 2500000,
-        "previous_market_value_eur": 500000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 1720000,
-        "age": 35,
-        "reasons": [
-          "-0.15: late-career low-market ability caution"
-        ],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [
-            "-0.15: late-career low-market ability caution"
-          ],
-          "other_adjustment": []
-        }
-      },
-      "veteran_reality_check": true
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 86,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 86,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00465717",
     "transfermarkt_id": "465717",
     "player_name": "Jayden Bogle",
@@ -102851,78 +102714,6 @@
         "note": "Neutral default. Match engine owns fluid state before each fixture."
       },
       "effective_match_rating": 87,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-00234227",
-    "transfermarkt_id": "234227",
-    "player_name": "Juan Pablo Vigón",
-    "transfermarkt_name": "Juan Pablo Vigón",
-    "club_name": "Tigres UANL",
-    "current_competition_code": "MEXA",
-    "position": "Central Midfield",
-    "position_group": "MID",
-    "age": 35,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 87.31,
-      "base_smw_equivalent_rating": 87,
-      "ability_component": -0.15,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": -0.15,
-      "underlying_ability_raw": 86,
-      "underlying_ability_rating": 86,
-      "explanation": {
-        "market_value_eur": 450000,
-        "highest_market_value_eur": 3000000,
-        "previous_market_value_eur": 500000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 6610000,
-        "age": 35,
-        "reasons": [
-          "-0.15: late-career low-market ability caution"
-        ],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [
-            "-0.15: late-career low-market ability caution"
-          ],
-          "other_adjustment": []
-        }
-      },
-      "veteran_reality_check": true
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 86,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 86,
       "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
     }
   },
@@ -103511,6 +103302,78 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 796000,
         "age": 36,
+        "reasons": [
+          "-0.15: late-career low-market ability caution"
+        ],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [
+            "-0.15: late-career low-market ability caution"
+          ],
+          "other_adjustment": []
+        }
+      },
+      "veteran_reality_check": true
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 86,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 86,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00264133",
+    "transfermarkt_id": "264133",
+    "player_name": "Luis Reyes",
+    "transfermarkt_name": "Luis Reyes",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Left-Back",
+    "position_group": "DEF",
+    "age": 35,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 87.3,
+      "base_smw_equivalent_rating": 87,
+      "ability_component": -0.15,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": -0.15,
+      "underlying_ability_raw": 86,
+      "underlying_ability_rating": 86,
+      "explanation": {
+        "market_value_eur": 400000,
+        "highest_market_value_eur": 2500000,
+        "previous_market_value_eur": 450000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 1720000,
+        "age": 35,
         "reasons": [
           "-0.15: late-career low-market ability caution"
         ],
@@ -104386,6 +104249,145 @@
         "note": "Neutral default. Match engine owns fluid state before each fixture."
       },
       "effective_match_rating": 86,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00234227",
+    "transfermarkt_id": "234227",
+    "player_name": "Juan Pablo Vigón",
+    "transfermarkt_name": "Juan Pablo Vigón",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Central Midfield",
+    "position_group": "MID",
+    "age": 35,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 87.29,
+      "base_smw_equivalent_rating": 87,
+      "ability_component": -0.15,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": -0.15,
+      "underlying_ability_raw": 86,
+      "underlying_ability_rating": 86,
+      "explanation": {
+        "market_value_eur": 400000,
+        "highest_market_value_eur": 3000000,
+        "previous_market_value_eur": 450000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 6610000,
+        "age": 35,
+        "reasons": [
+          "-0.15: late-career low-market ability caution"
+        ],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [
+            "-0.15: late-career low-market ability caution"
+          ],
+          "other_adjustment": []
+        }
+      },
+      "veteran_reality_check": true
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 86,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 86,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00125165",
+    "transfermarkt_id": "125165",
+    "player_name": "Jesús Corona",
+    "transfermarkt_name": "Jesús Corona",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Right Winger",
+    "position_group": "ATT",
+    "age": 33,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 87.14,
+      "base_smw_equivalent_rating": 87,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 87.14,
+      "underlying_ability_rating": 87,
+      "explanation": {
+        "market_value_eur": 1300000,
+        "highest_market_value_eur": 30000000,
+        "previous_market_value_eur": 1500000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 20500000,
+        "age": 33,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 87,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 87,
       "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
     }
   },
@@ -113636,78 +113638,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00131093",
-    "transfermarkt_id": "131093",
-    "player_name": "Stefan Medina",
-    "transfermarkt_name": "Stefan Medina",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Right-Back",
-    "position_group": "DEF",
-    "age": 34,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 87.14,
-      "base_smw_equivalent_rating": 87,
-      "ability_component": -0.15,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": -0.15,
-      "underlying_ability_raw": 86,
-      "underlying_ability_rating": 86,
-      "explanation": {
-        "market_value_eur": 1000000,
-        "highest_market_value_eur": 4000000,
-        "previous_market_value_eur": 1200000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 3174000,
-        "age": 34,
-        "reasons": [
-          "-0.15: late-career low-market ability caution"
-        ],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [
-            "-0.15: late-career low-market ability caution"
-          ],
-          "other_adjustment": []
-        }
-      },
-      "veteran_reality_check": true
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 86,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 86,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00453016",
     "transfermarkt_id": "453016",
     "player_name": "Anthony Caci",
@@ -117453,6 +117383,78 @@
         "international_caps": 0,
         "international_goals": 0,
         "total_transfer_fees_eur": 6600000,
+        "age": 34,
+        "reasons": [
+          "-0.15: late-career low-market ability caution"
+        ],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [
+            "-0.15: late-career low-market ability caution"
+          ],
+          "other_adjustment": []
+        }
+      },
+      "veteran_reality_check": true
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 86,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 86,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00131093",
+    "transfermarkt_id": "131093",
+    "player_name": "Stefan Medina",
+    "transfermarkt_name": "Stefan Medina",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Right-Back",
+    "position_group": "DEF",
+    "age": 34,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 87.08,
+      "base_smw_equivalent_rating": 87,
+      "ability_component": -0.15,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": -0.15,
+      "underlying_ability_raw": 86,
+      "underlying_ability_rating": 86,
+      "explanation": {
+        "market_value_eur": 800000,
+        "highest_market_value_eur": 4000000,
+        "previous_market_value_eur": 1000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 3174000,
         "age": 34,
         "reasons": [
           "-0.15: late-career low-market ability caution"
@@ -127761,6 +127763,73 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-00256866",
+    "transfermarkt_id": "256866",
+    "player_name": "Carlos Salcedo",
+    "transfermarkt_name": "Carlos Salcedo",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Centre-Back",
+    "position_group": "DEF",
+    "age": 33,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 86.79,
+      "base_smw_equivalent_rating": 87,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 86.79,
+      "underlying_ability_rating": 87,
+      "explanation": {
+        "market_value_eur": 800000,
+        "highest_market_value_eur": 10000000,
+        "previous_market_value_eur": 900000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 20470000,
+        "age": 33,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 87,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 87,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-00361074",
     "transfermarkt_id": "361074",
     "player_name": "Peer Koopmeiners",
@@ -128854,73 +128923,6 @@
         "note": "Neutral default. Match engine owns fluid state before each fixture."
       },
       "effective_match_rating": 86,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-00214775",
-    "transfermarkt_id": "214775",
-    "player_name": "Óliver Torres",
-    "transfermarkt_name": "Óliver Torres",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Central Midfield",
-    "position_group": "MID",
-    "age": 31,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 86.77,
-      "base_smw_equivalent_rating": 87,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 86.77,
-      "underlying_ability_rating": 87,
-      "explanation": {
-        "market_value_eur": 3000000,
-        "highest_market_value_eur": 17000000,
-        "previous_market_value_eur": 3500000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 31000000,
-        "age": 31,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 87,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 87,
       "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
     }
   },
@@ -131811,73 +131813,6 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 0,
         "age": 24,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 87,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 87,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-00310744",
-    "transfermarkt_id": "310744",
-    "player_name": "Fernando Gorriarán",
-    "transfermarkt_name": "Fernando Gorriarán",
-    "club_name": "Tigres UANL",
-    "current_competition_code": "MEXA",
-    "position": "Central Midfield",
-    "position_group": "MID",
-    "age": 31,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 86.71,
-      "base_smw_equivalent_rating": 87,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 86.71,
-      "underlying_ability_rating": 87,
-      "explanation": {
-        "market_value_eur": 3500000,
-        "highest_market_value_eur": 9000000,
-        "previous_market_value_eur": 4000000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 15300000,
-        "age": 31,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -135817,6 +135752,73 @@
         "international_goals": 3,
         "total_transfer_fees_eur": 0,
         "age": 33,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 87,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 87,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00214775",
+    "transfermarkt_id": "214775",
+    "player_name": "Óliver Torres",
+    "transfermarkt_name": "Óliver Torres",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Central Midfield",
+    "position_group": "MID",
+    "age": 31,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 86.64,
+      "base_smw_equivalent_rating": 87,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 86.64,
+      "underlying_ability_rating": 87,
+      "explanation": {
+        "market_value_eur": 2500000,
+        "highest_market_value_eur": 17000000,
+        "previous_market_value_eur": 3000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 31000000,
+        "age": 31,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -140178,6 +140180,73 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 4000000,
         "age": 26,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 87,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 87,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00310744",
+    "transfermarkt_id": "310744",
+    "player_name": "Fernando Gorriarán",
+    "transfermarkt_name": "Fernando Gorriarán",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Central Midfield",
+    "position_group": "MID",
+    "age": 31,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 86.58,
+      "base_smw_equivalent_rating": 87,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 86.58,
+      "underlying_ability_rating": 87,
+      "explanation": {
+        "market_value_eur": 3000000,
+        "highest_market_value_eur": 9000000,
+        "previous_market_value_eur": 3500000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 15300000,
+        "age": 31,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -147736,6 +147805,77 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-00280379",
+    "transfermarkt_id": "280379",
+    "player_name": "Luis Cárdenas",
+    "transfermarkt_name": "Luis Cárdenas",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Goalkeeper",
+    "position_group": "GK",
+    "age": 33,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 86.37,
+      "base_smw_equivalent_rating": 86,
+      "ability_component": 0.1,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0.1,
+      "underlying_ability_raw": 86.47,
+      "underlying_ability_rating": 86,
+      "explanation": {
+        "market_value_eur": 200000,
+        "highest_market_value_eur": 600000,
+        "previous_market_value_eur": 250000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 0,
+        "age": 33,
+        "reasons": [
+          "+0.1: goalkeeper longevity stability"
+        ],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": [
+            "+0.1: goalkeeper longevity stability"
+          ]
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 86,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 86,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-00207446",
     "transfermarkt_id": "207446",
     "player_name": "Antônio Carlos Cunha Capocasali Junior",
@@ -151077,6 +151217,73 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-00503343",
+    "transfermarkt_id": "503343",
+    "player_name": "Alan Franco",
+    "transfermarkt_name": "Alan Franco",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Centre-Back",
+    "position_group": "DEF",
+    "age": 30,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 86.42,
+      "base_smw_equivalent_rating": 86,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 86.42,
+      "underlying_ability_rating": 86,
+      "explanation": {
+        "market_value_eur": 4000000,
+        "highest_market_value_eur": 7500000,
+        "previous_market_value_eur": 4000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 4482654,
+        "age": 30,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 86,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 86,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-00356197",
     "transfermarkt_id": "356197",
     "player_name": "Alfonso Pedraza",
@@ -151783,73 +151990,6 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 5400000,
         "age": 24,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 86,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 86,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-00256866",
-    "transfermarkt_id": "256866",
-    "player_name": "Carlos Salcedo",
-    "transfermarkt_name": "Carlos Salcedo",
-    "club_name": "club_2407",
-    "current_competition_code": "",
-    "position": "Centre-Back",
-    "position_group": "DEF",
-    "age": 32,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 86.41,
-      "base_smw_equivalent_rating": 86,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 86.41,
-      "underlying_ability_rating": 86,
-      "explanation": {
-        "market_value_eur": 900000,
-        "highest_market_value_eur": 10000000,
-        "previous_market_value_eur": 1000000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 20470000,
-        "age": 32,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -154585,6 +154725,73 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-00333760",
+    "transfermarkt_id": "333760",
+    "player_name": "Jorge Rodríguez",
+    "transfermarkt_name": "Jorge Rodríguez",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Defensive Midfield",
+    "position_group": "DEF",
+    "age": 31,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 86.37,
+      "base_smw_equivalent_rating": 86,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 86.37,
+      "underlying_ability_rating": 86,
+      "explanation": {
+        "market_value_eur": 2500000,
+        "highest_market_value_eur": 5000000,
+        "previous_market_value_eur": 3000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 5363260,
+        "age": 31,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 86,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 86,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-00923945",
     "transfermarkt_id": "923945",
     "player_name": "Noahkai Banks",
@@ -156028,6 +156235,73 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 14500000,
         "age": 29,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 86,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 86,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00189410",
+    "transfermarkt_id": "189410",
+    "player_name": "Rodrigo Aguirre",
+    "transfermarkt_name": "Rodrigo Aguirre",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Centre-Forward",
+    "position_group": "ATT",
+    "age": 32,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 86.35,
+      "base_smw_equivalent_rating": 86,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 86.35,
+      "underlying_ability_rating": 86,
+      "explanation": {
+        "market_value_eur": 2000000,
+        "highest_market_value_eur": 4500000,
+        "previous_market_value_eur": 2300000,
+        "international_caps": 13,
+        "international_goals": 4,
+        "total_transfer_fees_eur": 13540000,
+        "age": 32,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -173198,6 +173472,73 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-00347577",
+    "transfermarkt_id": "347577",
+    "player_name": "Ricardo Chávez",
+    "transfermarkt_name": "Ricardo Chávez",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Right-Back",
+    "position_group": "DEF",
+    "age": 31,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 86.12,
+      "base_smw_equivalent_rating": 86,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 86.12,
+      "underlying_ability_rating": 86,
+      "explanation": {
+        "market_value_eur": 1800000,
+        "highest_market_value_eur": 3500000,
+        "previous_market_value_eur": 2000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 0,
+        "age": 31,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 86,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 86,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-00923759",
     "transfermarkt_id": "923759",
     "player_name": "Valentin Atangana",
@@ -174385,73 +174726,6 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 14000000,
         "age": 20,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 86,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 86,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-00333760",
-    "transfermarkt_id": "333760",
-    "player_name": "Jorge Rodríguez",
-    "transfermarkt_name": "Jorge Rodríguez",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Defensive Midfield",
-    "position_group": "DEF",
-    "age": 30,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 86.1,
-      "base_smw_equivalent_rating": 86,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 86.1,
-      "underlying_ability_rating": 86,
-      "explanation": {
-        "market_value_eur": 3000000,
-        "highest_market_value_eur": 5000000,
-        "previous_market_value_eur": 3200000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 5363260,
-        "age": 30,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -177278,73 +177552,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00503343",
-    "transfermarkt_id": "503343",
-    "player_name": "Alan Franco",
-    "transfermarkt_name": "Alan Franco",
-    "club_name": "Tigres UANL",
-    "current_competition_code": "MEXA",
-    "position": "Centre-Back",
-    "position_group": "DEF",
-    "age": 29,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 86.06,
-      "base_smw_equivalent_rating": 86,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 86.06,
-      "underlying_ability_rating": 86,
-      "explanation": {
-        "market_value_eur": 4000000,
-        "highest_market_value_eur": 7500000,
-        "previous_market_value_eur": 4000000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 4482654,
-        "age": 29,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 86,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 86,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00257376",
     "transfermarkt_id": "257376",
     "player_name": "Domingos Duarte",
@@ -177975,77 +178182,6 @@
       "explanation": {
         "market_value_eur": 225000,
         "highest_market_value_eur": 500000,
-        "previous_market_value_eur": 250000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 0,
-        "age": 32,
-        "reasons": [
-          "+0.1: goalkeeper longevity stability"
-        ],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": [
-            "+0.1: goalkeeper longevity stability"
-          ]
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 86,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 86,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-00280379",
-    "transfermarkt_id": "280379",
-    "player_name": "Luis Cárdenas",
-    "transfermarkt_name": "Luis Cárdenas",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Goalkeeper",
-    "position_group": "GK",
-    "age": 32,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 85.96,
-      "base_smw_equivalent_rating": 86,
-      "ability_component": 0.1,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0.1,
-      "underlying_ability_raw": 86.06,
-      "underlying_ability_rating": 86,
-      "explanation": {
-        "market_value_eur": 200000,
-        "highest_market_value_eur": 600000,
         "previous_market_value_eur": 250000,
         "international_caps": 0,
         "international_goals": 0,
@@ -181362,73 +181498,6 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 29805260,
         "age": 24,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 86,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 86,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-00189410",
-    "transfermarkt_id": "189410",
-    "player_name": "Rodrigo Aguirre",
-    "transfermarkt_name": "Rodrigo Aguirre",
-    "club_name": "Tigres UANL",
-    "current_competition_code": "MEXA",
-    "position": "Centre-Forward",
-    "position_group": "ATT",
-    "age": 31,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 86.02,
-      "base_smw_equivalent_rating": 86,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 86.02,
-      "underlying_ability_rating": 86,
-      "explanation": {
-        "market_value_eur": 2300000,
-        "highest_market_value_eur": 4500000,
-        "previous_market_value_eur": 2500000,
-        "international_caps": 11,
-        "international_goals": 3,
-        "total_transfer_fees_eur": 13540000,
-        "age": 31,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -204446,73 +204515,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00636784",
-    "transfermarkt_id": "636784",
-    "player_name": "Luca Orellano",
-    "transfermarkt_name": "Luca Orellano",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Right Winger",
-    "position_group": "ATT",
-    "age": 26,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 85.72,
-      "base_smw_equivalent_rating": 86,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 85.72,
-      "underlying_ability_rating": 86,
-      "explanation": {
-        "market_value_eur": 8000000,
-        "highest_market_value_eur": 8000000,
-        "previous_market_value_eur": 8000000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 10040000,
-        "age": 26,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 86,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 86,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00668235",
     "transfermarkt_id": "668235",
     "player_name": "Marlon Gomes Claudino",
@@ -205085,73 +205087,6 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 800000,
         "age": 29,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 86,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 86,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-00312568",
-    "transfermarkt_id": "312568",
-    "player_name": "Jesús Angulo",
-    "transfermarkt_name": "Jesús Angulo",
-    "club_name": "Tigres UANL",
-    "current_competition_code": "MEXA",
-    "position": "Centre-Back",
-    "position_group": "DEF",
-    "age": 28,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 85.71,
-      "base_smw_equivalent_rating": 86,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 85.71,
-      "underlying_ability_rating": 86,
-      "explanation": {
-        "market_value_eur": 4000000,
-        "highest_market_value_eur": 7000000,
-        "previous_market_value_eur": 4500000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 7000000,
-        "age": 28,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -211135,6 +211070,73 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-00347932",
+    "transfermarkt_id": "347932",
+    "player_name": "Guillermo Martínez",
+    "transfermarkt_name": "Guillermo Martínez",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Centre-Forward",
+    "position_group": "ATT",
+    "age": 31,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 85.65,
+      "base_smw_equivalent_rating": 86,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 85.65,
+      "underlying_ability_rating": 86,
+      "explanation": {
+        "market_value_eur": 1300000,
+        "highest_market_value_eur": 3000000,
+        "previous_market_value_eur": 1500000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 3720000,
+        "age": 31,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 86,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 86,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-00607226",
     "transfermarkt_id": "607226",
     "player_name": "Loum Tchaouna",
@@ -213114,6 +213116,73 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 0,
         "age": 31,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 86,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 86,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00636784",
+    "transfermarkt_id": "636784",
+    "player_name": "Luca Orellano",
+    "transfermarkt_name": "Luca Orellano",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Right Winger",
+    "position_group": "ATT",
+    "age": 26,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 85.62,
+      "base_smw_equivalent_rating": 86,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 85.62,
+      "underlying_ability_rating": 86,
+      "explanation": {
+        "market_value_eur": 7500000,
+        "highest_market_value_eur": 8000000,
+        "previous_market_value_eur": 8000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 10040000,
+        "age": 26,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -215250,6 +215319,73 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-00687359",
+    "transfermarkt_id": "687359",
+    "player_name": "Rômulo Zanré Zwarg",
+    "transfermarkt_name": "Rômulo Zanré Zwarg",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Defensive Midfield",
+    "position_group": "DEF",
+    "age": 26,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 85.6,
+      "base_smw_equivalent_rating": 86,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 85.6,
+      "underlying_ability_rating": 86,
+      "explanation": {
+        "market_value_eur": 6500000,
+        "highest_market_value_eur": 6500000,
+        "previous_market_value_eur": 6000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 5565000,
+        "age": 26,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 86,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 86,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-00345323",
     "transfermarkt_id": "345323",
     "player_name": "Yuma Suzuki",
@@ -215719,6 +215855,73 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-00312568",
+    "transfermarkt_id": "312568",
+    "player_name": "Jesús Angulo",
+    "transfermarkt_name": "Jesús Angulo",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Centre-Back",
+    "position_group": "DEF",
+    "age": 28,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 85.59,
+      "base_smw_equivalent_rating": 86,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 85.59,
+      "underlying_ability_rating": 86,
+      "explanation": {
+        "market_value_eur": 3500000,
+        "highest_market_value_eur": 7000000,
+        "previous_market_value_eur": 4000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 7000000,
+        "age": 28,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 86,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 86,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-00342209",
     "transfermarkt_id": "342209",
     "player_name": "Kévin N'Doram",
@@ -215881,6 +216084,73 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 14750000,
         "age": 27,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 86,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 86,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00295426",
+    "transfermarkt_id": "295426",
+    "player_name": "Osvaldo Rodríguez",
+    "transfermarkt_name": "Osvaldo Rodríguez",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Left-Back",
+    "position_group": "DEF",
+    "age": 30,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 85.59,
+      "base_smw_equivalent_rating": 86,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 85.59,
+      "underlying_ability_rating": 86,
+      "explanation": {
+        "market_value_eur": 1300000,
+        "highest_market_value_eur": 3500000,
+        "previous_market_value_eur": 1500000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 2300000,
+        "age": 30,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -222617,73 +222887,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00295373",
-    "transfermarkt_id": "295373",
-    "player_name": "Érick Aguirre",
-    "transfermarkt_name": "Érick Aguirre",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Right-Back",
-    "position_group": "DEF",
-    "age": 29,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 85.5,
-      "base_smw_equivalent_rating": 85,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 85.5,
-      "underlying_ability_rating": 85,
-      "explanation": {
-        "market_value_eur": 2000000,
-        "highest_market_value_eur": 6000000,
-        "previous_market_value_eur": 2200000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 4600000,
-        "age": 29,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 85,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 85,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00241481",
     "transfermarkt_id": "241481",
     "player_name": "Jaïro Riedewald",
@@ -228021,73 +228224,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00687359",
-    "transfermarkt_id": "687359",
-    "player_name": "Rômulo Zanré Zwarg",
-    "transfermarkt_name": "Rômulo Zanré Zwarg",
-    "club_name": "Tigres UANL",
-    "current_competition_code": "MEXA",
-    "position": "Defensive Midfield",
-    "position_group": "DEF",
-    "age": 26,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 85.44,
-      "base_smw_equivalent_rating": 85,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 85.44,
-      "underlying_ability_rating": 85,
-      "explanation": {
-        "market_value_eur": 6000000,
-        "highest_market_value_eur": 6000000,
-        "previous_market_value_eur": 5000000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 5565000,
-        "age": 26,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 85,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 85,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00279457",
     "transfermarkt_id": "279457",
     "player_name": "Ryan Kent",
@@ -232912,6 +233048,73 @@
         "international_caps": 0,
         "international_goals": 0,
         "total_transfer_fees_eur": 6700000,
+        "age": 29,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 85,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 85,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00295373",
+    "transfermarkt_id": "295373",
+    "player_name": "Érick Aguirre",
+    "transfermarkt_name": "Érick Aguirre",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Right-Back",
+    "position_group": "DEF",
+    "age": 29,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 85.38,
+      "base_smw_equivalent_rating": 85,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 85.38,
+      "underlying_ability_rating": 85,
+      "explanation": {
+        "market_value_eur": 1500000,
+        "highest_market_value_eur": 6000000,
+        "previous_market_value_eur": 2000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 4600000,
         "age": 29,
         "reasons": [],
         "reasons_by_component": {
@@ -243354,73 +243557,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00295426",
-    "transfermarkt_id": "295426",
-    "player_name": "Osvaldo Rodríguez",
-    "transfermarkt_name": "Osvaldo Rodríguez",
-    "club_name": "Tigres UANL",
-    "current_competition_code": "MEXA",
-    "position": "Left-Back",
-    "position_group": "DEF",
-    "age": 29,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 85.26,
-      "base_smw_equivalent_rating": 85,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 85.26,
-      "underlying_ability_rating": 85,
-      "explanation": {
-        "market_value_eur": 1500000,
-        "highest_market_value_eur": 3500000,
-        "previous_market_value_eur": 1500000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 2300000,
-        "age": 29,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 85,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 85,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00374282",
     "transfermarkt_id": "374282",
     "player_name": "Tah Anunga",
@@ -246176,6 +246312,73 @@
           "other_adjustment": [
             "+0.1: goalkeeper longevity stability"
           ]
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 85,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 85,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00469718",
+    "transfermarkt_id": "469718",
+    "player_name": "Gerardo Arteaga",
+    "transfermarkt_name": "Gerardo Arteaga",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Left-Back",
+    "position_group": "DEF",
+    "age": 28,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 85.23,
+      "base_smw_equivalent_rating": 85,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 85.23,
+      "underlying_ability_rating": 85,
+      "explanation": {
+        "market_value_eur": 2000000,
+        "highest_market_value_eur": 7000000,
+        "previous_market_value_eur": 3200000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 8000000,
+        "age": 28,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
         }
       }
     },
@@ -273579,73 +273782,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00469718",
-    "transfermarkt_id": "469718",
-    "player_name": "Gerardo Arteaga",
-    "transfermarkt_name": "Gerardo Arteaga",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Left-Back",
-    "position_group": "DEF",
-    "age": 27,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 84.91,
-      "base_smw_equivalent_rating": 85,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 84.91,
-      "underlying_ability_rating": 85,
-      "explanation": {
-        "market_value_eur": 2000000,
-        "highest_market_value_eur": 7000000,
-        "previous_market_value_eur": 3200000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 0,
-        "age": 27,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 85,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 85,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00638732",
     "transfermarkt_id": "638732",
     "player_name": "Henry Kessler",
@@ -282617,6 +282753,73 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-00686444",
+    "transfermarkt_id": "686444",
+    "player_name": "Víctor Guzmán",
+    "transfermarkt_name": "Víctor Guzmán",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Centre-Back",
+    "position_group": "DEF",
+    "age": 24,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 84.82,
+      "base_smw_equivalent_rating": 85,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 84.82,
+      "underlying_ability_rating": 85,
+      "explanation": {
+        "market_value_eur": 5500000,
+        "highest_market_value_eur": 8500000,
+        "previous_market_value_eur": 5000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 0,
+        "age": 24,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 85,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 85,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-00297583",
     "transfermarkt_id": "297583",
     "player_name": "Woo-yeong Jeong",
@@ -290370,73 +290573,6 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 0,
         "age": 29,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 85,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 85,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-00686444",
-    "transfermarkt_id": "686444",
-    "player_name": "Víctor Guzmán",
-    "transfermarkt_name": "Víctor Guzmán",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Centre-Back",
-    "position_group": "DEF",
-    "age": 24,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 84.73,
-      "base_smw_equivalent_rating": 85,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 84.73,
-      "underlying_ability_rating": 85,
-      "explanation": {
-        "market_value_eur": 5000000,
-        "highest_market_value_eur": 8500000,
-        "previous_market_value_eur": 5000000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 0,
-        "age": 24,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -301233,6 +301369,73 @@
         "market_value_eur": 1200000,
         "highest_market_value_eur": 6000000,
         "previous_market_value_eur": 1300000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 0,
+        "age": 28,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 85,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 85,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00611018",
+    "transfermarkt_id": "611018",
+    "player_name": "Francisco Reyes",
+    "transfermarkt_name": "Francisco Reyes",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Left-Back",
+    "position_group": "DEF",
+    "age": 28,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 84.61,
+      "base_smw_equivalent_rating": 85,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 84.61,
+      "underlying_ability_rating": 85,
+      "explanation": {
+        "market_value_eur": 1000000,
+        "highest_market_value_eur": 1000000,
+        "previous_market_value_eur": 800000,
         "international_caps": 0,
         "international_goals": 0,
         "total_transfer_fees_eur": 0,
@@ -346059,73 +346262,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00611018",
-    "transfermarkt_id": "611018",
-    "player_name": "Francisco Reyes",
-    "transfermarkt_name": "Francisco Reyes",
-    "club_name": "Tigres UANL",
-    "current_competition_code": "MEXA",
-    "position": "Centre-Back",
-    "position_group": "DEF",
-    "age": 27,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 84.15,
-      "base_smw_equivalent_rating": 84,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 84.15,
-      "underlying_ability_rating": 84,
-      "explanation": {
-        "market_value_eur": 800000,
-        "highest_market_value_eur": 800000,
-        "previous_market_value_eur": 450000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 0,
-        "age": 27,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 84,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 84,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00737524",
     "transfermarkt_id": "737524",
     "player_name": "Hossam Abdelmaguid Abdelsalam",
@@ -360197,73 +360333,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00371168",
-    "transfermarkt_id": "371168",
-    "player_name": "Roberto de la Rosa",
-    "transfermarkt_name": "Roberto de la Rosa",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Centre-Forward",
-    "position_group": "ATT",
-    "age": 26,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 84.02,
-      "base_smw_equivalent_rating": 84,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 84.02,
-      "underlying_ability_rating": 84,
-      "explanation": {
-        "market_value_eur": 2000000,
-        "highest_market_value_eur": 2000000,
-        "previous_market_value_eur": 2000000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 0,
-        "age": 26,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 84,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 84,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00743951",
     "transfermarkt_id": "743951",
     "player_name": "Thiago Nicolás Borbas Silva",
@@ -363934,6 +364003,73 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 0,
         "age": 25,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 84,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 84,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00371168",
+    "transfermarkt_id": "371168",
+    "player_name": "Roberto de la Rosa",
+    "transfermarkt_name": "Roberto de la Rosa",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Centre-Forward",
+    "position_group": "ATT",
+    "age": 26,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 83.98,
+      "base_smw_equivalent_rating": 84,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 83.98,
+      "underlying_ability_rating": 84,
+      "explanation": {
+        "market_value_eur": 1800000,
+        "highest_market_value_eur": 2000000,
+        "previous_market_value_eur": 2000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 0,
+        "age": 26,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -375478,6 +375614,73 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-00577489",
+    "transfermarkt_id": "577489",
+    "player_name": "Emiliano Gómez",
+    "transfermarkt_name": "Emiliano Gómez",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Left Winger",
+    "position_group": "ATT",
+    "age": 25,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 83.86,
+      "base_smw_equivalent_rating": 84,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 83.86,
+      "underlying_ability_rating": 84,
+      "explanation": {
+        "market_value_eur": 2500000,
+        "highest_market_value_eur": 2500000,
+        "previous_market_value_eur": 2500000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 5450650,
+        "age": 25,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 84,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 84,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-00502682",
     "transfermarkt_id": "502682",
     "player_name": "Giorgi Guliashvili",
@@ -385005,6 +385208,73 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 0,
         "age": 25,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 84,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 84,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00668495",
+    "transfermarkt_id": "668495",
+    "player_name": "Marcelo Flores",
+    "transfermarkt_name": "Marcelo Flores",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Left Winger",
+    "position_group": "ATT",
+    "age": 23,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 83.78,
+      "base_smw_equivalent_rating": 84,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 83.78,
+      "underlying_ability_rating": 84,
+      "explanation": {
+        "market_value_eur": 4000000,
+        "highest_market_value_eur": 4500000,
+        "previous_market_value_eur": 4500000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 815000,
+        "age": 23,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -404811,73 +405081,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-00668495",
-    "transfermarkt_id": "668495",
-    "player_name": "Marcelo Flores",
-    "transfermarkt_name": "Marcelo Flores",
-    "club_name": "Tigres UANL",
-    "current_competition_code": "MEXA",
-    "position": "Left Winger",
-    "position_group": "ATT",
-    "age": 22,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 83.58,
-      "base_smw_equivalent_rating": 84,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 83.58,
-      "underlying_ability_rating": 84,
-      "explanation": {
-        "market_value_eur": 4500000,
-        "highest_market_value_eur": 4500000,
-        "previous_market_value_eur": 4000000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 815000,
-        "age": 22,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 84,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 84,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00553229",
     "transfermarkt_id": "553229",
     "player_name": "Miguel Lamego Tavares",
@@ -405844,6 +406047,73 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 5000000,
         "age": 22,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 84,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 84,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00532240",
+    "transfermarkt_id": "532240",
+    "player_name": "Ricardo Monreal",
+    "transfermarkt_name": "Ricardo Monreal",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Centre-Forward",
+    "position_group": "ATT",
+    "age": 25,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 83.57,
+      "base_smw_equivalent_rating": 84,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 83.57,
+      "underlying_ability_rating": 84,
+      "explanation": {
+        "market_value_eur": 1500000,
+        "highest_market_value_eur": 2000000,
+        "previous_market_value_eur": 1500000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 1700000,
+        "age": 25,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -432619,73 +432889,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-01171460",
-    "transfermarkt_id": "1171460",
-    "player_name": "César Garza",
-    "transfermarkt_name": "César Garza",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Defensive Midfield",
-    "position_group": "DEF",
-    "age": 21,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 83.3,
-      "base_smw_equivalent_rating": 83,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 83.3,
-      "underlying_ability_rating": 83,
-      "explanation": {
-        "market_value_eur": 3000000,
-        "highest_market_value_eur": 3500000,
-        "previous_market_value_eur": 3500000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 0,
-        "age": 21,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 83,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 83,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-00775403",
     "transfermarkt_id": "775403",
     "player_name": "Hugo Gambor",
@@ -444444,6 +444647,73 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 0,
         "age": 24,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 83,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 83,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-01171460",
+    "transfermarkt_id": "1171460",
+    "player_name": "César Garza",
+    "transfermarkt_name": "César Garza",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Defensive Midfield",
+    "position_group": "DEF",
+    "age": 21,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 83.17,
+      "base_smw_equivalent_rating": 83,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 83.17,
+      "underlying_ability_rating": 83,
+      "explanation": {
+        "market_value_eur": 2500000,
+        "highest_market_value_eur": 3500000,
+        "previous_market_value_eur": 3000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 0,
+        "age": 21,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -524563,6 +524833,73 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-01094408",
+    "transfermarkt_id": "1094408",
+    "player_name": "Diego Sánchez",
+    "transfermarkt_name": "Diego Sánchez",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Left Winger",
+    "position_group": "ATT",
+    "age": 21,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 82.38,
+      "base_smw_equivalent_rating": 82,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 82.38,
+      "underlying_ability_rating": 82,
+      "explanation": {
+        "market_value_eur": 1500000,
+        "highest_market_value_eur": 1500000,
+        "previous_market_value_eur": 1000000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 0,
+        "age": 21,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 82,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 82,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-00928630",
     "transfermarkt_id": "928630",
     "player_name": "Finn de Bruin",
@@ -544003,73 +544340,6 @@
     }
   },
   {
-    "tbg_player_id": "tbg-tm-01094408",
-    "transfermarkt_id": "1094408",
-    "player_name": "Diego Sánchez",
-    "transfermarkt_name": "Diego Sánchez",
-    "club_name": "Tigres UANL",
-    "current_competition_code": "MEXA",
-    "position": "Left Winger",
-    "position_group": "ATT",
-    "age": 21,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 82.16,
-      "base_smw_equivalent_rating": 82,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 82.16,
-      "underlying_ability_rating": 82,
-      "explanation": {
-        "market_value_eur": 1000000,
-        "highest_market_value_eur": 1000000,
-        "previous_market_value_eur": 500000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 0,
-        "age": 21,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 82,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 82,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
     "tbg_player_id": "tbg-tm-01010225",
     "transfermarkt_id": "1010225",
     "player_name": "Jonas Lietaert",
@@ -555095,6 +555365,73 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 0,
         "age": 20,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 82,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 82,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-00944086",
+    "transfermarkt_id": "944086",
+    "player_name": "César Bustos",
+    "transfermarkt_name": "César Bustos",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Centre-Back",
+    "position_group": "DEF",
+    "age": 21,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 82.03,
+      "base_smw_equivalent_rating": 82,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 82.03,
+      "underlying_ability_rating": 82,
+      "explanation": {
+        "market_value_eur": 100000,
+        "highest_market_value_eur": 100000,
+        "previous_market_value_eur": 100000,
+        "international_caps": 0,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 0,
+        "age": 21,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -573123,73 +573460,6 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 1000000,
         "age": 21,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 82,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 82,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-00944086",
-    "transfermarkt_id": "944086",
-    "player_name": "César Bustos",
-    "transfermarkt_name": "César Bustos",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Centre-Back",
-    "position_group": "DEF",
-    "age": 20,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 81.8,
-      "base_smw_equivalent_rating": 82,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 81.8,
-      "underlying_ability_rating": 82,
-      "explanation": {
-        "market_value_eur": 100000,
-        "highest_market_value_eur": 100000,
-        "previous_market_value_eur": 100000,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 0,
-        "age": 20,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -594359,6 +594629,73 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-01263461",
+    "transfermarkt_id": "1263461",
+    "player_name": "Henrique Simeone",
+    "transfermarkt_name": "Henrique Simeone",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Defensive Midfield",
+    "position_group": "DEF",
+    "age": 19,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 81.44,
+      "base_smw_equivalent_rating": 81,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 81.44,
+      "underlying_ability_rating": 81,
+      "explanation": {
+        "market_value_eur": 25000,
+        "highest_market_value_eur": 25000,
+        "previous_market_value_eur": 0,
+        "international_caps": 8,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 0,
+        "age": 19,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 81,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 81,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-01220141",
     "transfermarkt_id": "1220141",
     "player_name": "Mateus Xavier de Sousa",
@@ -594588,73 +594925,6 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 0,
         "age": 20,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 81,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 81,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-01263461",
-    "transfermarkt_id": "1263461",
-    "player_name": "Henrique Simeone",
-    "transfermarkt_name": "Henrique Simeone",
-    "club_name": "Tigres UANL",
-    "current_competition_code": "MEXA",
-    "position": "Defensive Midfield",
-    "position_group": "DEF",
-    "age": 19,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 81.43,
-      "base_smw_equivalent_rating": 81,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 81.43,
-      "underlying_ability_rating": 81,
-      "explanation": {
-        "market_value_eur": 25000,
-        "highest_market_value_eur": 25000,
-        "previous_market_value_eur": 0,
-        "international_caps": 6,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 0,
-        "age": 19,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -596704,6 +596974,73 @@
     }
   },
   {
+    "tbg_player_id": "tbg-tm-01015089",
+    "transfermarkt_id": "1015089",
+    "player_name": "Sebastián Rodríguez",
+    "transfermarkt_name": "Sebastián Rodríguez",
+    "club_name": "CF Monterrey",
+    "current_competition_code": "MEXA",
+    "position": "Central Midfield",
+    "position_group": "MID",
+    "age": 19,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 81.38,
+      "base_smw_equivalent_rating": 81,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 81.38,
+      "underlying_ability_rating": 81,
+      "explanation": {
+        "market_value_eur": 25000,
+        "highest_market_value_eur": 25000,
+        "previous_market_value_eur": 0,
+        "international_caps": 2,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 0,
+        "age": 19,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 81,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 81,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
     "tbg_player_id": "tbg-tm-01119031",
     "transfermarkt_id": "1119031",
     "player_name": "Siyabonga Mabena",
@@ -598276,6 +598613,73 @@
         "international_caps": 0,
         "international_goals": 0,
         "total_transfer_fees_eur": 437000,
+        "age": 19,
+        "reasons": [],
+        "reasons_by_component": {
+          "elite_trajectory_adjustment": [],
+          "class_retention_adjustment": [],
+          "prestige_adjustment": [],
+          "current_ability_caution": [],
+          "other_adjustment": []
+        }
+      }
+    },
+    "current_state": {
+      "form_modifier": 0,
+      "fitness_modifier": 0,
+      "match_sharpness_modifier": 0,
+      "morale_modifier": 0,
+      "fatigue_modifier": 0,
+      "tactical_fit_modifier": 0,
+      "availability_modifier": 0,
+      "total_modifier": 0,
+      "note": "Neutral default. Match engine owns fluid state before each fixture."
+    },
+    "engine": {
+      "underlying_ability_rating": 81,
+      "current_state": {
+        "form_modifier": 0,
+        "fitness_modifier": 0,
+        "match_sharpness_modifier": 0,
+        "morale_modifier": 0,
+        "fatigue_modifier": 0,
+        "tactical_fit_modifier": 0,
+        "availability_modifier": 0,
+        "total_modifier": 0,
+        "note": "Neutral default. Match engine owns fluid state before each fixture."
+      },
+      "effective_match_rating": 81,
+      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
+    }
+  },
+  {
+    "tbg_player_id": "tbg-tm-01288364",
+    "transfermarkt_id": "1288364",
+    "player_name": "Jaidyn Contreras",
+    "transfermarkt_name": "Jaidyn Contreras",
+    "club_name": "Tigres UANL",
+    "current_competition_code": "MEXA",
+    "position": "Left Winger",
+    "position_group": "ATT",
+    "age": 19,
+    "ability": {
+      "model_version": "tbg-v3-sticky-ability-fluid-form",
+      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
+      "base_smw_equivalent_raw": 81.33,
+      "base_smw_equivalent_rating": 81,
+      "ability_component": 0,
+      "prestige_component": 0,
+      "elite_trajectory_component": 0,
+      "total_sticky_adjustment": 0,
+      "underlying_ability_raw": 81.33,
+      "underlying_ability_rating": 81,
+      "explanation": {
+        "market_value_eur": 100000,
+        "highest_market_value_eur": 100000,
+        "previous_market_value_eur": 0,
+        "international_caps": 7,
+        "international_goals": 0,
+        "total_transfer_fees_eur": 0,
         "age": 19,
         "reasons": [],
         "reasons_by_component": {
@@ -603204,73 +603608,6 @@
         "international_goals": 0,
         "total_transfer_fees_eur": 0,
         "age": 19,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 81,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 81,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-01015089",
-    "transfermarkt_id": "1015089",
-    "player_name": "Sebastián Rodríguez",
-    "transfermarkt_name": "Sebastián Rodríguez",
-    "club_name": "CF Monterrey",
-    "current_competition_code": "MEXA",
-    "position": "Central Midfield",
-    "position_group": "MID",
-    "age": 18,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 81.17,
-      "base_smw_equivalent_rating": 81,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 81.17,
-      "underlying_ability_rating": 81,
-      "explanation": {
-        "market_value_eur": 25000,
-        "highest_market_value_eur": 25000,
-        "previous_market_value_eur": 0,
-        "international_caps": 2,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 0,
-        "age": 18,
         "reasons": [],
         "reasons_by_component": {
           "elite_trajectory_adjustment": [],
@@ -628047,73 +628384,6 @@
     "transfermarkt_name": "Finn Barkowsky",
     "club_name": "Hamburger SV",
     "current_competition_code": "L1",
-    "position": "Left Winger",
-    "position_group": "ATT",
-    "age": 18,
-    "ability": {
-      "model_version": "tbg-v3-sticky-ability-fluid-form",
-      "philosophy": "Ability is sticky; form, fitness, sharpness, morale, fatigue and tactical fit are fluid match-engine state.",
-      "base_smw_equivalent_raw": 79.33,
-      "base_smw_equivalent_rating": 79,
-      "ability_component": 0,
-      "prestige_component": 0,
-      "elite_trajectory_component": 0,
-      "total_sticky_adjustment": 0,
-      "underlying_ability_raw": 79.33,
-      "underlying_ability_rating": 79,
-      "explanation": {
-        "market_value_eur": 0,
-        "highest_market_value_eur": 0,
-        "previous_market_value_eur": 0,
-        "international_caps": 0,
-        "international_goals": 0,
-        "total_transfer_fees_eur": 0,
-        "age": 18,
-        "reasons": [],
-        "reasons_by_component": {
-          "elite_trajectory_adjustment": [],
-          "class_retention_adjustment": [],
-          "prestige_adjustment": [],
-          "current_ability_caution": [],
-          "other_adjustment": []
-        }
-      }
-    },
-    "current_state": {
-      "form_modifier": 0,
-      "fitness_modifier": 0,
-      "match_sharpness_modifier": 0,
-      "morale_modifier": 0,
-      "fatigue_modifier": 0,
-      "tactical_fit_modifier": 0,
-      "availability_modifier": 0,
-      "total_modifier": 0,
-      "note": "Neutral default. Match engine owns fluid state before each fixture."
-    },
-    "engine": {
-      "underlying_ability_rating": 79,
-      "current_state": {
-        "form_modifier": 0,
-        "fitness_modifier": 0,
-        "match_sharpness_modifier": 0,
-        "morale_modifier": 0,
-        "fatigue_modifier": 0,
-        "tactical_fit_modifier": 0,
-        "availability_modifier": 0,
-        "total_modifier": 0,
-        "note": "Neutral default. Match engine owns fluid state before each fixture."
-      },
-      "effective_match_rating": 79,
-      "engine_note": "Data repo supplies neutral state. Match engine should replace current_state per fixture."
-    }
-  },
-  {
-    "tbg_player_id": "tbg-tm-01288364",
-    "transfermarkt_id": "1288364",
-    "player_name": "Jaidyn Contreras",
-    "transfermarkt_name": "Jaidyn Contreras",
-    "club_name": "FC Dallas",
-    "current_competition_code": "MLS1",
     "position": "Left Winger",
     "position_group": "ATT",
     "age": 18,
