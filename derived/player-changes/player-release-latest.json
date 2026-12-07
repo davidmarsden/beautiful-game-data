@@ -1,35 +1,35 @@
 {
   "version": "tbg-player-release-latest-v1",
   "release": {
-    "release_id": "prls_2072ae7102eb57e9cb54",
-    "slot": "2026-11-30",
-    "published_at": "2026-11-30T22:26:20.326Z",
-    "event_count": 17
+    "release_id": "prls_9edb18c5ab815355e60a",
+    "slot": "2026-12-07",
+    "published_at": "2026-12-07T22:46:44.264Z",
+    "event_count": 9
   },
   "ratings_updates": [
     {
-      "event_id": "pchg_b47ec05c3ec1bebd7c399297",
+      "event_id": "pchg_ee9ff8c6668c1b3449d67257",
       "event_type": "rating_change",
-      "player_id": "tbg-tm-01355486",
-      "transfermarkt_id": "1355486",
-      "player_name": "Vitor Fernandes Chaves Teixeira",
-      "before": 80,
-      "after": 82,
+      "player_id": "tbg-tm-01288364",
+      "transfermarkt_id": "1288364",
+      "player_name": "Jaidyn Contreras",
+      "before": 79,
+      "after": 81,
       "delta": 2,
-      "detected_at": "2026-11-30T16:56:44.576Z",
+      "detected_at": "2026-12-07T16:55:15.919Z",
       "provenance": {
         "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.769Z",
-        "market_value_determined": "2026-09-28",
+        "source_scraped_at": "2026-12-07T16:55:01.310Z",
+        "market_value_determined": "2026-10-21",
         "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
         "rating_inputs": {
-          "market_value_eur": 1500000,
-          "highest_market_value_eur": 1500000,
+          "market_value_eur": 100000,
+          "highest_market_value_eur": 100000,
           "previous_market_value_eur": 0,
-          "international_caps": 3,
+          "international_caps": 7,
           "international_goals": 0,
           "total_transfer_fees_eur": 0,
-          "age": 18,
+          "age": 19,
           "reasons": [],
           "reasons_by_component": {
             "elite_trajectory_adjustment": [],
@@ -39,152 +39,32 @@
             "other_adjustment": []
           }
         },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
+        "player_database_edition_generated_at": "2026-12-07T16:55:15.919Z"
       }
     },
     {
-      "event_id": "pchg_1044d3cd53dfb5590d885bbb",
+      "event_id": "pchg_04c200c6823307fcf1cad3f8",
       "event_type": "rating_change",
-      "player_id": "tbg-tm-00349701",
-      "transfermarkt_id": "349701",
-      "player_name": "Antonee Robinson",
-      "before": 90,
-      "after": 91,
-      "delta": 1,
-      "detected_at": "2026-11-30T16:56:44.576Z",
-      "provenance": {
-        "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:47.913Z",
-        "market_value_determined": "2026-06-03",
-        "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
-        "rating_inputs": {
-          "market_value_eur": 22000000,
-          "highest_market_value_eur": 35000000,
-          "previous_market_value_eur": 25000000,
-          "international_caps": 62,
-          "international_goals": 5,
-          "total_transfer_fees_eur": 4300000,
-          "age": 29,
-          "reasons": [
-            "+0.2: major international experience"
-          ],
-          "reasons_by_component": {
-            "elite_trajectory_adjustment": [],
-            "class_retention_adjustment": [],
-            "prestige_adjustment": [
-              "+0.2: major international experience"
-            ],
-            "current_ability_caution": [],
-            "other_adjustment": []
-          }
-        },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
-      }
-    },
-    {
-      "event_id": "pchg_f0b7d8dc9f4b06cccf4c738a",
-      "event_type": "rating_change",
-      "player_id": "tbg-tm-00347900",
-      "transfermarkt_id": "347900",
-      "player_name": "Jerdy Schouten",
-      "before": 90,
-      "after": 89,
-      "delta": -1,
-      "detected_at": "2026-11-30T16:56:44.576Z",
-      "provenance": {
-        "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:47.913Z",
-        "market_value_determined": "2026-09-25",
-        "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
-        "rating_inputs": {
-          "market_value_eur": 16000000,
-          "highest_market_value_eur": 35000000,
-          "previous_market_value_eur": 20000000,
-          "international_caps": 0,
-          "international_goals": 0,
-          "total_transfer_fees_eur": 14800000,
-          "age": 29,
-          "reasons": [],
-          "reasons_by_component": {
-            "elite_trajectory_adjustment": [],
-            "class_retention_adjustment": [],
-            "prestige_adjustment": [],
-            "current_ability_caution": [],
-            "other_adjustment": []
-          }
-        },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
-      }
-    },
-    {
-      "event_id": "pchg_b420955709cd1b941be238b1",
-      "event_type": "rating_change",
-      "player_id": "tbg-tm-00029241",
-      "transfermarkt_id": "29241",
-      "player_name": "Thiago Silva",
-      "before": 87,
-      "after": 88,
-      "delta": 1,
-      "detected_at": "2026-11-30T16:56:44.576Z",
-      "provenance": {
-        "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.436Z",
-        "market_value_determined": "2026-05-28",
-        "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
-        "rating_inputs": {
-          "market_value_eur": 500000,
-          "highest_market_value_eur": 40000000,
-          "previous_market_value_eur": 600000,
-          "international_caps": 0,
-          "international_goals": 0,
-          "total_transfer_fees_eur": 60000000,
-          "age": 42,
-          "reasons": [
-            "-0.15: late-career low-market ability caution",
-            "-0.15: large fall from peak current-ability caution",
-            "+0.25: form is temporary, class is permanent safeguard",
-            "+0.15: late-career elite class inertia"
-          ],
-          "reasons_by_component": {
-            "elite_trajectory_adjustment": [],
-            "class_retention_adjustment": [
-              "+0.25: form is temporary, class is permanent safeguard",
-              "+0.15: late-career elite class inertia"
-            ],
-            "prestige_adjustment": [],
-            "current_ability_caution": [
-              "-0.15: late-career low-market ability caution",
-              "-0.15: large fall from peak current-ability caution"
-            ],
-            "other_adjustment": []
-          }
-        },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
-      }
-    },
-    {
-      "event_id": "pchg_1937fb5d7ce563962d1ee334",
-      "event_type": "rating_change",
-      "player_id": "tbg-tm-00457533",
-      "transfermarkt_id": "457533",
-      "player_name": "Agustín Canobbio",
+      "player_id": "tbg-tm-00256866",
+      "transfermarkt_id": "256866",
+      "player_name": "Carlos Salcedo",
       "before": 86,
       "after": 87,
       "delta": 1,
-      "detected_at": "2026-11-30T16:56:44.576Z",
+      "detected_at": "2026-12-07T16:55:15.919Z",
       "provenance": {
         "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.536Z",
-        "market_value_determined": "2026-09-28",
+        "source_scraped_at": "2026-12-07T16:55:01.103Z",
+        "market_value_determined": "2026-09-23",
         "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
         "rating_inputs": {
-          "market_value_eur": 9000000,
-          "highest_market_value_eur": 9000000,
-          "previous_market_value_eur": 8000000,
+          "market_value_eur": 800000,
+          "highest_market_value_eur": 10000000,
+          "previous_market_value_eur": 900000,
           "international_caps": 0,
           "international_goals": 0,
-          "total_transfer_fees_eur": 9300000,
-          "age": 28,
+          "total_transfer_fees_eur": 20470000,
+          "age": 33,
           "reasons": [],
           "reasons_by_component": {
             "elite_trajectory_adjustment": [],
@@ -194,31 +74,66 @@
             "other_adjustment": []
           }
         },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
+        "player_database_edition_generated_at": "2026-12-07T16:55:15.919Z"
       }
     },
     {
-      "event_id": "pchg_053fccef6ba34485f7607cb3",
+      "event_id": "pchg_520c95bec9dd8469a0d0a4b7",
       "event_type": "rating_change",
-      "player_id": "tbg-tm-00503052",
-      "transfermarkt_id": "503052",
-      "player_name": "Tomás Cuello",
+      "player_id": "tbg-tm-00295426",
+      "transfermarkt_id": "295426",
+      "player_name": "Osvaldo Rodríguez",
       "before": 85,
       "after": 86,
       "delta": 1,
-      "detected_at": "2026-11-30T16:56:44.576Z",
+      "detected_at": "2026-12-07T16:55:15.919Z",
       "provenance": {
         "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.536Z",
-        "market_value_determined": "2026-09-28",
+        "source_scraped_at": "2026-12-07T16:55:01.103Z",
+        "market_value_determined": "2026-09-23",
         "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
         "rating_inputs": {
-          "market_value_eur": 8000000,
-          "highest_market_value_eur": 8000000,
+          "market_value_eur": 1300000,
+          "highest_market_value_eur": 3500000,
+          "previous_market_value_eur": 1500000,
+          "international_caps": 0,
+          "international_goals": 0,
+          "total_transfer_fees_eur": 2300000,
+          "age": 30,
+          "reasons": [],
+          "reasons_by_component": {
+            "elite_trajectory_adjustment": [],
+            "class_retention_adjustment": [],
+            "prestige_adjustment": [],
+            "current_ability_caution": [],
+            "other_adjustment": []
+          }
+        },
+        "player_database_edition_generated_at": "2026-12-07T16:55:15.919Z"
+      }
+    },
+    {
+      "event_id": "pchg_aab5d08cc016f780deb171ee",
+      "event_type": "rating_change",
+      "player_id": "tbg-tm-00687359",
+      "transfermarkt_id": "687359",
+      "player_name": "Rômulo Zanré Zwarg",
+      "before": 85,
+      "after": 86,
+      "delta": 1,
+      "detected_at": "2026-12-07T16:55:15.919Z",
+      "provenance": {
+        "source": "apify-transfermarkt-global-player-scraper",
+        "source_scraped_at": "2026-12-07T16:55:01.227Z",
+        "market_value_determined": "2026-09-23",
+        "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
+        "rating_inputs": {
+          "market_value_eur": 6500000,
+          "highest_market_value_eur": 6500000,
           "previous_market_value_eur": 6000000,
           "international_caps": 0,
           "international_goals": 0,
-          "total_transfer_fees_eur": 8000000,
+          "total_transfer_fees_eur": 5565000,
           "age": 26,
           "reasons": [],
           "reasons_by_component": {
@@ -229,254 +144,32 @@
             "other_adjustment": []
           }
         },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
+        "player_database_edition_generated_at": "2026-12-07T16:55:15.919Z"
       }
     },
     {
-      "event_id": "pchg_32a72b4642ede6410ecaf24b",
+      "event_id": "pchg_5a0cf8f14e7efa3260f04e51",
       "event_type": "rating_change",
-      "player_id": "tbg-tm-00067920",
-      "transfermarkt_id": "67920",
-      "player_name": "Paulo Henrique Chagas de Lima",
-      "before": 87,
-      "after": 86,
-      "delta": -1,
-      "detected_at": "2026-11-30T16:56:44.576Z",
-      "provenance": {
-        "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.436Z",
-        "market_value_determined": "2026-05-26",
-        "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
-        "rating_inputs": {
-          "market_value_eur": 300000,
-          "highest_market_value_eur": 18000000,
-          "previous_market_value_eur": 350000,
-          "international_caps": 0,
-          "international_goals": 0,
-          "total_transfer_fees_eur": 18500000,
-          "age": 37,
-          "reasons": [
-            "-0.15: late-career low-market ability caution"
-          ],
-          "reasons_by_component": {
-            "elite_trajectory_adjustment": [],
-            "class_retention_adjustment": [],
-            "prestige_adjustment": [],
-            "current_ability_caution": [
-              "-0.15: late-career low-market ability caution"
-            ],
-            "other_adjustment": []
-          }
-        },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
-      }
-    },
-    {
-      "event_id": "pchg_737771ebb80243d610666292",
-      "event_type": "rating_change",
-      "player_id": "tbg-tm-00624291",
-      "transfermarkt_id": "624291",
-      "player_name": "Ignácio da Silva Oliveira",
-      "before": 85,
-      "after": 86,
-      "delta": 1,
-      "detected_at": "2026-11-30T16:56:44.576Z",
-      "provenance": {
-        "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.536Z",
-        "market_value_determined": "2026-09-28",
-        "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
-        "rating_inputs": {
-          "market_value_eur": 3500000,
-          "highest_market_value_eur": 3500000,
-          "previous_market_value_eur": 2000000,
-          "international_caps": 0,
-          "international_goals": 0,
-          "total_transfer_fees_eur": 2000000,
-          "age": 29,
-          "reasons": [],
-          "reasons_by_component": {
-            "elite_trajectory_adjustment": [],
-            "class_retention_adjustment": [],
-            "prestige_adjustment": [],
-            "current_ability_caution": [],
-            "other_adjustment": []
-          }
-        },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
-      }
-    },
-    {
-      "event_id": "pchg_92799e590335f1c5dae581cd",
-      "event_type": "rating_change",
-      "player_id": "tbg-tm-00495689",
-      "transfermarkt_id": "495689",
-      "player_name": "Julián Millán",
-      "before": 85,
-      "after": 86,
-      "delta": 1,
-      "detected_at": "2026-11-30T16:56:44.576Z",
-      "provenance": {
-        "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.536Z",
-        "market_value_determined": "2026-09-28",
-        "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
-        "rating_inputs": {
-          "market_value_eur": 4000000,
-          "highest_market_value_eur": 4000000,
-          "previous_market_value_eur": 3500000,
-          "international_caps": 0,
-          "international_goals": 0,
-          "total_transfer_fees_eur": 5640000,
-          "age": 28,
-          "reasons": [],
-          "reasons_by_component": {
-            "elite_trajectory_adjustment": [],
-            "class_retention_adjustment": [],
-            "prestige_adjustment": [],
-            "current_ability_caution": [],
-            "other_adjustment": []
-          }
-        },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
-      }
-    },
-    {
-      "event_id": "pchg_930ff9e38ded41b28c25660e",
-      "event_type": "rating_change",
-      "player_id": "tbg-tm-00175169",
-      "transfermarkt_id": "175169",
-      "player_name": "Bernard Anício Caldeira Duarte",
-      "before": 87,
-      "after": 86,
-      "delta": -1,
-      "detected_at": "2026-11-30T16:56:44.576Z",
-      "provenance": {
-        "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.436Z",
-        "market_value_determined": "2026-05-26",
-        "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
-        "rating_inputs": {
-          "market_value_eur": 600000,
-          "highest_market_value_eur": 20000000,
-          "previous_market_value_eur": 750000,
-          "international_caps": 0,
-          "international_goals": 0,
-          "total_transfer_fees_eur": 26000000,
-          "age": 34,
-          "reasons": [
-            "-0.15: late-career low-market ability caution"
-          ],
-          "reasons_by_component": {
-            "elite_trajectory_adjustment": [],
-            "class_retention_adjustment": [],
-            "prestige_adjustment": [],
-            "current_ability_caution": [
-              "-0.15: late-career low-market ability caution"
-            ],
-            "other_adjustment": []
-          }
-        },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
-      }
-    },
-    {
-      "event_id": "pchg_cc40a6bbfe6646245f7159fb",
-      "event_type": "rating_change",
-      "player_id": "tbg-tm-00856085",
-      "transfermarkt_id": "856085",
-      "player_name": "John Kennedy",
-      "before": 85,
-      "after": 86,
-      "delta": 1,
-      "detected_at": "2026-11-30T16:56:44.576Z",
-      "provenance": {
-        "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.684Z",
-        "market_value_determined": "2026-09-28",
-        "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
-        "rating_inputs": {
-          "market_value_eur": 12000000,
-          "highest_market_value_eur": 12000000,
-          "previous_market_value_eur": 9000000,
-          "international_caps": 0,
-          "international_goals": 0,
-          "total_transfer_fees_eur": 470000,
-          "age": 24,
-          "reasons": [],
-          "reasons_by_component": {
-            "elite_trajectory_adjustment": [],
-            "class_retention_adjustment": [],
-            "prestige_adjustment": [],
-            "current_ability_caution": [],
-            "other_adjustment": []
-          }
-        },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
-      }
-    },
-    {
-      "event_id": "pchg_31a833365bc567aa1bf3d619",
-      "event_type": "rating_change",
-      "player_id": "tbg-tm-00590039",
-      "transfermarkt_id": "590039",
-      "player_name": "Vitor Eudes de Souza Costa",
+      "player_id": "tbg-tm-00611018",
+      "transfermarkt_id": "611018",
+      "player_name": "Francisco Reyes",
       "before": 84,
       "after": 85,
       "delta": 1,
-      "detected_at": "2026-11-30T16:56:44.576Z",
+      "detected_at": "2026-12-07T16:55:15.919Z",
       "provenance": {
         "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.536Z",
-        "market_value_determined": "2026-05-26",
+        "source_scraped_at": "2026-12-07T16:55:01.227Z",
+        "market_value_determined": "2026-09-23",
         "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
         "rating_inputs": {
-          "market_value_eur": 400000,
-          "highest_market_value_eur": 400000,
-          "previous_market_value_eur": 400000,
+          "market_value_eur": 1000000,
+          "highest_market_value_eur": 1000000,
+          "previous_market_value_eur": 800000,
           "international_caps": 0,
           "international_goals": 0,
           "total_transfer_fees_eur": 0,
           "age": 28,
-          "reasons": [
-            "+0.1: goalkeeper longevity stability"
-          ],
-          "reasons_by_component": {
-            "elite_trajectory_adjustment": [],
-            "class_retention_adjustment": [],
-            "prestige_adjustment": [],
-            "current_ability_caution": [],
-            "other_adjustment": [
-              "+0.1: goalkeeper longevity stability"
-            ]
-          }
-        },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
-      }
-    },
-    {
-      "event_id": "pchg_8d4e426706e170f6ac6ad45e",
-      "event_type": "rating_change",
-      "player_id": "tbg-tm-00627226",
-      "transfermarkt_id": "627226",
-      "player_name": "Reinier Jesus Carvalho",
-      "before": 84,
-      "after": 85,
-      "delta": 1,
-      "detected_at": "2026-11-30T16:56:44.576Z",
-      "provenance": {
-        "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.536Z",
-        "market_value_determined": "2026-09-28",
-        "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
-        "rating_inputs": {
-          "market_value_eur": 4000000,
-          "highest_market_value_eur": 25000000,
-          "previous_market_value_eur": 2000000,
-          "international_caps": 0,
-          "international_goals": 0,
-          "total_transfer_fees_eur": 30000000,
-          "age": 24,
           "reasons": [],
           "reasons_by_component": {
             "elite_trajectory_adjustment": [],
@@ -486,108 +179,38 @@
             "other_adjustment": []
           }
         },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
-      }
-    },
-    {
-      "event_id": "pchg_965ee06758348d8c60232408",
-      "event_type": "rating_change",
-      "player_id": "tbg-tm-00984416",
-      "transfermarkt_id": "984416",
-      "player_name": "Rodrigo Castillo",
-      "before": 86,
-      "after": 85,
-      "delta": -1,
-      "detected_at": "2026-11-30T16:56:44.576Z",
-      "provenance": {
-        "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.684Z",
-        "market_value_determined": "2026-05-26",
-        "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
-        "rating_inputs": {
-          "market_value_eur": 6000000,
-          "highest_market_value_eur": 6000000,
-          "previous_market_value_eur": 6000000,
-          "international_caps": 0,
-          "international_goals": 0,
-          "total_transfer_fees_eur": 10300000,
-          "age": 27,
-          "reasons": [],
-          "reasons_by_component": {
-            "elite_trajectory_adjustment": [],
-            "class_retention_adjustment": [],
-            "prestige_adjustment": [],
-            "current_ability_caution": [],
-            "other_adjustment": []
-          }
-        },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
-      }
-    },
-    {
-      "event_id": "pchg_658415154c5217d7335a41f4",
-      "event_type": "rating_change",
-      "player_id": "tbg-tm-01365061",
-      "transfermarkt_id": "1365061",
-      "player_name": "Cauã Campos Soares",
-      "before": 81,
-      "after": 82,
-      "delta": 1,
-      "detected_at": "2026-11-30T16:56:44.576Z",
-      "provenance": {
-        "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.769Z",
-        "market_value_determined": "2026-09-28",
-        "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
-        "rating_inputs": {
-          "market_value_eur": 1500000,
-          "highest_market_value_eur": 1500000,
-          "previous_market_value_eur": 500000,
-          "international_caps": 0,
-          "international_goals": 0,
-          "total_transfer_fees_eur": 0,
-          "age": 18,
-          "reasons": [],
-          "reasons_by_component": {
-            "elite_trajectory_adjustment": [],
-            "class_retention_adjustment": [],
-            "prestige_adjustment": [],
-            "current_ability_caution": [],
-            "other_adjustment": []
-          }
-        },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
+        "player_database_edition_generated_at": "2026-12-07T16:55:15.919Z"
       }
     }
   ],
   "new_players": [
     {
-      "event_id": "pchg_372e338be1310a5b7b0aabfe",
+      "event_id": "pchg_4528655db06f032c4620bd1b",
       "event_type": "new_player",
-      "player_id": "tbg-tm-01219751",
-      "transfermarkt_id": "1219751",
-      "player_name": "Leonardo de Oliveira Jance",
+      "player_id": "tbg-tm-00347577",
+      "transfermarkt_id": "347577",
+      "player_name": "Ricardo Chávez",
       "before": null,
       "after": {
-        "tbg_rating": 80,
-        "current_club": "Fluminense Football Club",
-        "market_value_eur": 0
+        "tbg_rating": 86,
+        "current_club": "CF Monterrey",
+        "market_value_eur": 1800000
       },
       "delta": null,
-      "detected_at": "2026-11-30T16:56:44.576Z",
+      "detected_at": "2026-12-07T16:55:15.919Z",
       "provenance": {
         "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.769Z",
-        "market_value_determined": null,
+        "source_scraped_at": "2026-12-07T16:55:01.227Z",
+        "market_value_determined": "2026-09-23",
         "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
         "rating_inputs": {
-          "market_value_eur": 0,
-          "highest_market_value_eur": 0,
-          "previous_market_value_eur": 0,
+          "market_value_eur": 1800000,
+          "highest_market_value_eur": 3500000,
+          "previous_market_value_eur": 2000000,
           "international_caps": 0,
           "international_goals": 0,
           "total_transfer_fees_eur": 0,
-          "age": 21,
+          "age": 31,
           "reasons": [],
           "reasons_by_component": {
             "elite_trajectory_adjustment": [],
@@ -597,36 +220,36 @@
             "other_adjustment": []
           }
         },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
+        "player_database_edition_generated_at": "2026-12-07T16:55:15.919Z"
       }
     },
     {
-      "event_id": "pchg_aefeca6f4d1aaa6337aba5d0",
+      "event_id": "pchg_af359be571b108c19da8521f",
       "event_type": "new_player",
-      "player_id": "tbg-tm-01084666",
-      "transfermarkt_id": "1084666",
-      "player_name": "Luis Fernando Santos da Silva",
+      "player_id": "tbg-tm-00347932",
+      "transfermarkt_id": "347932",
+      "player_name": "Guillermo Martínez",
       "before": null,
       "after": {
-        "tbg_rating": 80,
-        "current_club": "Fluminense Football Club",
-        "market_value_eur": 0
+        "tbg_rating": 86,
+        "current_club": "Tigres UANL",
+        "market_value_eur": 1300000
       },
       "delta": null,
-      "detected_at": "2026-11-30T16:56:44.576Z",
+      "detected_at": "2026-12-07T16:55:15.919Z",
       "provenance": {
         "source": "apify-transfermarkt-global-player-scraper",
-        "source_scraped_at": "2026-11-30T16:50:58.684Z",
-        "market_value_determined": null,
+        "source_scraped_at": "2026-12-07T16:55:01.227Z",
+        "market_value_determined": "2026-09-23",
         "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
         "rating_inputs": {
-          "market_value_eur": 0,
-          "highest_market_value_eur": 0,
-          "previous_market_value_eur": 0,
+          "market_value_eur": 1300000,
+          "highest_market_value_eur": 3000000,
+          "previous_market_value_eur": 1500000,
           "international_caps": 0,
           "international_goals": 0,
-          "total_transfer_fees_eur": 0,
-          "age": 21,
+          "total_transfer_fees_eur": 3720000,
+          "age": 31,
           "reasons": [],
           "reasons_by_component": {
             "elite_trajectory_adjustment": [],
@@ -636,7 +259,85 @@
             "other_adjustment": []
           }
         },
-        "player_database_edition_generated_at": "2026-11-30T16:56:44.576Z"
+        "player_database_edition_generated_at": "2026-12-07T16:55:15.919Z"
+      }
+    },
+    {
+      "event_id": "pchg_513a763d222bdb23a9d372c9",
+      "event_type": "new_player",
+      "player_id": "tbg-tm-00577489",
+      "transfermarkt_id": "577489",
+      "player_name": "Emiliano Gómez",
+      "before": null,
+      "after": {
+        "tbg_rating": 84,
+        "current_club": "Tigres UANL",
+        "market_value_eur": 2500000
+      },
+      "delta": null,
+      "detected_at": "2026-12-07T16:55:15.919Z",
+      "provenance": {
+        "source": "apify-transfermarkt-global-player-scraper",
+        "source_scraped_at": "2026-12-07T16:55:01.227Z",
+        "market_value_determined": "2026-05-20",
+        "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
+        "rating_inputs": {
+          "market_value_eur": 2500000,
+          "highest_market_value_eur": 2500000,
+          "previous_market_value_eur": 2500000,
+          "international_caps": 0,
+          "international_goals": 0,
+          "total_transfer_fees_eur": 5450650,
+          "age": 25,
+          "reasons": [],
+          "reasons_by_component": {
+            "elite_trajectory_adjustment": [],
+            "class_retention_adjustment": [],
+            "prestige_adjustment": [],
+            "current_ability_caution": [],
+            "other_adjustment": []
+          }
+        },
+        "player_database_edition_generated_at": "2026-12-07T16:55:15.919Z"
+      }
+    },
+    {
+      "event_id": "pchg_1bfa859057d1663068e0c4e9",
+      "event_type": "new_player",
+      "player_id": "tbg-tm-00532240",
+      "transfermarkt_id": "532240",
+      "player_name": "Ricardo Monreal",
+      "before": null,
+      "after": {
+        "tbg_rating": 84,
+        "current_club": "Tigres UANL",
+        "market_value_eur": 1500000
+      },
+      "delta": null,
+      "detected_at": "2026-12-07T16:55:15.919Z",
+      "provenance": {
+        "source": "apify-transfermarkt-global-player-scraper",
+        "source_scraped_at": "2026-12-07T16:55:01.227Z",
+        "market_value_determined": "2026-05-20",
+        "rating_model_version": "tbg-v3-sticky-ability-fluid-form",
+        "rating_inputs": {
+          "market_value_eur": 1500000,
+          "highest_market_value_eur": 2000000,
+          "previous_market_value_eur": 1500000,
+          "international_caps": 0,
+          "international_goals": 0,
+          "total_transfer_fees_eur": 1700000,
+          "age": 25,
+          "reasons": [],
+          "reasons_by_component": {
+            "elite_trajectory_adjustment": [],
+            "class_retention_adjustment": [],
+            "prestige_adjustment": [],
+            "current_ability_caution": [],
+            "other_adjustment": []
+          }
+        },
+        "player_database_edition_generated_at": "2026-12-07T16:55:15.919Z"
       }
     }
   ],
