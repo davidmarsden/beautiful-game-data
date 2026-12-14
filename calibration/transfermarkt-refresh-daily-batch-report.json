@@ -1,879 +1,873 @@
 {
-  "generated_at": "2026-12-07T16:54:48.639Z",
+  "generated_at": "2026-12-14T22:25:27.981Z",
   "policy_version": "tbg-transfermarkt-refresh-tiers-v1.0",
   "mode": "daily",
   "description": "Assigned squads, elite players, wonderkids and the stalest high-priority records.",
-  "master_players": 9237,
-  "known_non_retired_players": 9228,
-  "eligible_known_players": 8989,
-  "fresh_cache_excluded": 239,
+  "master_players": 9241,
+  "known_non_retired_players": 9232,
+  "eligible_known_players": 9009,
+  "fresh_cache_excluded": 223,
   "min_source_age_days": 21,
   "retired_excluded": 9,
   "requested_players": 50,
-  "rotation_offset_before": 500,
-  "rotation_offset_after": 550,
+  "rotation_offset_before": 550,
+  "rotation_offset_after": 600,
   "composition": {
     "assigned": 50,
     "high_rating": 50,
-    "young": 6,
+    "young": 0,
     "valuable": 50
   },
   "players": [
     {
-      "id": "580195",
-      "score": 2062.8763906878485,
+      "id": "315853",
+      "score": 1838.6584012021308,
       "reasons": [
         "assigned",
         "high_rating",
-        "young",
         "valuable"
       ],
-      "player_name": "Jamal Musiala",
-      "age": 23,
-      "value": 80000000,
-      "rating": 94,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:49.120Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 3598
-    },
-    {
-      "id": "670681",
-      "score": 2053.752424620393,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "young",
-        "valuable"
-      ],
-      "player_name": "João Neves",
-      "age": 22,
-      "value": 140000000,
+      "player_name": "Alessandro Bastoni",
+      "age": 27,
+      "value": 65000000,
       "rating": 93,
       "assigned": true,
-      "scraped_at": "2026-11-16T13:34:49.120Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 4440
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1095
     },
     {
-      "id": "792380",
-      "score": 2042.4494032614696,
+      "id": "315858",
+      "score": 1837.4876003481631,
       "reasons": [
         "assigned",
         "high_rating",
-        "young",
         "valuable"
       ],
-      "player_name": "Aleksandar Pavlovic",
-      "age": 22,
-      "value": 90000000,
-      "rating": 91,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:49.120Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 5259
-    },
-    {
-      "id": "810092",
-      "score": 2041.996537533994,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "young",
-        "valuable"
-      ],
-      "player_name": "Warren Zaïre-Emery",
-      "age": 20,
-      "value": 80000000,
-      "rating": 90,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:49.120Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 5385
-    },
-    {
-      "id": "914562",
-      "score": 2035.8859450684974,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "young",
-        "valuable"
-      ],
-      "player_name": "Désiré Doué",
-      "age": 21,
-      "value": 120000000,
+      "player_name": "Gianluigi Donnarumma",
+      "age": 27,
+      "value": 45000000,
       "rating": 92,
       "assigned": true,
-      "scraped_at": "2026-11-16T13:34:49.120Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 6040
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1096
     },
     {
-      "id": "1075147",
-      "score": 2023.7470020680496,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "young",
-        "valuable"
-      ],
-      "player_name": "Lennart Karl",
-      "age": 18,
-      "value": 60000000,
-      "rating": 90,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:49.120Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 7194
-    },
-    {
-      "id": "161056",
-      "score": 1851.2103268050578,
+      "id": "289059",
+      "score": 1837.2112713781378,
       "reasons": [
         "assigned",
         "high_rating",
         "valuable"
       ],
-      "player_name": "Joshua Kimmich",
-      "age": 31,
-      "value": 35000000,
-      "rating": 94,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 30
-    },
-    {
-      "id": "159471",
-      "score": 1849.0772771774805,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Serge Gnabry",
-      "age": 31,
-      "value": 18000000,
-      "rating": 92,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 16
-    },
-    {
-      "id": "181767",
-      "score": 1848.911948330597,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Marcos Aoás Corrêa",
-      "age": 32,
-      "value": 28000000,
-      "rating": 93,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 138
-    },
-    {
-      "id": "196357",
-      "score": 1846.521359833545,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Jonathan Tah",
+      "player_name": "Mykola Matvienko",
       "age": 30,
-      "value": 28000000,
-      "rating": 92,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 263
-    },
-    {
-      "id": "177476",
-      "score": 1845.6761597508066,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Nathan Aké",
-      "age": 31,
-      "value": 10000000,
+      "value": 12000000,
       "rating": 90,
       "assigned": true,
-      "scraped_at": "2026-11-16T13:34:55.695Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 119
+      "scraped_at": "2026-11-23T15:54:58.448Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 889
     },
     {
-      "id": "192565",
-      "score": 1845.584034300551,
+      "id": "294057",
+      "score": 1836.6521383430677,
       "reasons": [
         "assigned",
         "high_rating",
         "valuable"
       ],
-      "player_name": "Leroy Sané",
-      "age": 30,
-      "value": 15000000,
+      "player_name": "James Maddison",
+      "age": 29,
+      "value": 17000000,
+      "rating": 90,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 953
+    },
+    {
+      "id": "314875",
+      "score": 1836.5779093555077,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Jarrod Bowen",
+      "age": 29,
+      "value": 30000000,
       "rating": 91,
       "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 233
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1072
     },
     {
-      "id": "223967",
-      "score": 1843.5657796367914,
+      "id": "325443",
+      "score": 1836.575749524881,
       "reasons": [
         "assigned",
         "high_rating",
         "valuable"
       ],
-      "player_name": "Konrad Laimer",
-      "age": 29,
-      "value": 32000000,
-      "rating": 91,
+      "player_name": "Viktor Gyökeres",
+      "age": 28,
+      "value": 55000000,
+      "rating": 92,
       "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 444
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1186
     },
     {
-      "id": "255942",
-      "score": 1843.0006720846563,
+      "id": "315969",
+      "score": 1836.4031477924157,
       "reasons": [
         "assigned",
         "high_rating",
         "valuable"
       ],
-      "player_name": "Nicolò Barella",
-      "age": 29,
-      "value": 50000000,
-      "rating": 93,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 692
-    },
-    {
-      "id": "249565",
-      "score": 1842.537870426304,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Youri Tielemans",
+      "player_name": "Scott McTominay",
       "age": 29,
       "value": 40000000,
-      "rating": 92,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 635
-    },
-    {
-      "id": "288230",
-      "score": 1842.2312826788298,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Ousmane Dembélé",
-      "age": 29,
-      "value": 100000000,
-      "rating": 95,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 968
-    },
-    {
-      "id": "242631",
-      "score": 1841.8153252454138,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Alex Iwobi",
-      "age": 30,
-      "value": 20000000,
       "rating": 91,
       "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 583
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1099
     },
     {
-      "id": "258923",
-      "score": 1841.28953472585,
+      "id": "315779",
+      "score": 1836.400655900938,
       "reasons": [
         "assigned",
         "high_rating",
         "valuable"
       ],
-      "player_name": "Marcus Rashford",
-      "age": 29,
+      "player_name": "Christian Pulisic",
+      "age": 28,
       "value": 35000000,
+      "rating": 91,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1094
+    },
+    {
+      "id": "371998",
+      "score": 1836.210624448988,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Vinicius José Paixão de Oliveira Junior",
+      "age": 26,
+      "value": 130000000,
+      "rating": 97,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.952Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1703
+    },
+    {
+      "id": "326330",
+      "score": 1836.1556267663589,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Frenkie de Jong",
+      "age": 29,
+      "value": 25000000,
       "rating": 92,
       "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 742
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1193
     },
     {
-      "id": "262749",
-      "score": 1840.9444702368087,
+      "id": "306024",
+      "score": 1836.1092287199608,
       "reasons": [
         "assigned",
         "high_rating",
         "valuable"
       ],
-      "player_name": "David Raya",
-      "age": 31,
+      "player_name": "Dominic Calvert-Lewin",
+      "age": 29,
+      "value": 25000000,
+      "rating": 90,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1017
+    },
+    {
+      "id": "357662",
+      "score": 1836.0184641853307,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Declan Rice",
+      "age": 27,
+      "value": 120000000,
+      "rating": 95,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.952Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1537
+    },
+    {
+      "id": "349066",
+      "score": 1835.9258264810233,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Alexander Isak",
+      "age": 27,
+      "value": 90000000,
+      "rating": 94,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1444
+    },
+    {
+      "id": "321528",
+      "score": 1835.7883273990594,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Denzel Dumfries",
+      "age": 30,
+      "value": 25000000,
+      "rating": 91,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1136
+    },
+    {
+      "id": "357565",
+      "score": 1835.7729342451667,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Rodrigo Hernández Cascante",
+      "age": 30,
+      "value": 60000000,
+      "rating": 95,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.952Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1532
+    },
+    {
+      "id": "314678",
+      "score": 1835.6670561673384,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Brahim Díaz",
+      "age": 27,
+      "value": 35000000,
+      "rating": 90,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1070
+    },
+    {
+      "id": "369081",
+      "score": 1835.594824150021,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Federico Valverde",
+      "age": 28,
+      "value": 90000000,
+      "rating": 96,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.952Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1654
+    },
+    {
+      "id": "344695",
+      "score": 1835.4238458121763,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Dayot Upamecano",
+      "age": 28,
+      "value": 75000000,
+      "rating": 93,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1392
+    },
+    {
+      "id": "324358",
+      "score": 1835.410927021659,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Ollie Watkins",
+      "age": 30,
+      "value": 25000000,
+      "rating": 91,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1170
+    },
+    {
+      "id": "326031",
+      "score": 1835.188926799659,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Matthijs de Ligt",
+      "age": 27,
+      "value": 25000000,
+      "rating": 91,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1190
+    },
+    {
+      "id": "338424",
+      "score": 1835.1011257118578,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Mikel Merino",
+      "age": 30,
+      "value": 25000000,
+      "rating": 92,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1288
+    },
+    {
+      "id": "324278",
+      "score": 1834.670547059815,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Christoph Baumgartner",
+      "age": 27,
+      "value": 40000000,
+      "rating": 90,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1165
+    },
+    {
+      "id": "335721",
+      "score": 1834.5802540805364,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Ben White",
+      "age": 29,
+      "value": 35000000,
+      "rating": 91,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1258
+    },
+    {
+      "id": "326029",
+      "score": 1834.542449491581,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Donyell Malen",
+      "age": 27,
+      "value": 55000000,
+      "rating": 90,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1189
+    },
+    {
+      "id": "334526",
+      "score": 1834.5229261336583,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Denis Zakaria",
+      "age": 29,
+      "value": 25000000,
+      "rating": 91,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1250
+    },
+    {
+      "id": "324503",
+      "score": 1834.5015550018372,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Vangelis Pavlidis",
+      "age": 27,
+      "value": 35000000,
+      "rating": 90,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.721Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1175
+    },
+    {
+      "id": "332697",
+      "score": 1833.7686075462059,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Weston McKennie",
+      "age": 28,
+      "value": 30000000,
+      "rating": 90,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1235
+    },
+    {
+      "id": "332705",
+      "score": 1833.7575075351058,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Tyler Adams",
+      "age": 27,
+      "value": 30000000,
+      "rating": 90,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1236
+    },
+    {
+      "id": "333014",
+      "score": 1833.6339262446584,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Sander Berge",
+      "age": 28,
+      "value": 25000000,
+      "rating": 90,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1240
+    },
+    {
+      "id": "333241",
+      "score": 1833.5148162094504,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Joelinton Cassio Apolinário de Lira",
+      "age": 30,
+      "value": 20000000,
+      "rating": 90,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1242
+    },
+    {
+      "id": "350219",
+      "score": 1833.3599051375036,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Fabián Ruiz",
+      "age": 30,
       "value": 30000000,
       "rating": 92,
       "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 767
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1452
     },
     {
-      "id": "242086",
-      "score": 1840.8363160027113,
+      "id": "341429",
+      "score": 1833.2413050198409,
       "reasons": [
         "assigned",
         "high_rating",
         "valuable"
       ],
-      "player_name": "Patrik Schick",
+      "player_name": "Davinson Sánchez",
       "age": 30,
-      "value": 18000000,
+      "value": 16000000,
+      "rating": 91,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1348
+    },
+    {
+      "id": "338670",
+      "score": 1833.147353647636,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Mile Svilar",
+      "age": 27,
+      "value": 35000000,
       "rating": 90,
       "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 577
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1297
     },
     {
-      "id": "243714",
-      "score": 1840.7040781656497,
+      "id": "344381",
+      "score": 1833.0244246351567,
       "reasons": [
         "assigned",
         "high_rating",
         "valuable"
       ],
-      "player_name": "Kingsley Coman",
-      "age": 30,
+      "player_name": "Christopher Nkunku",
+      "age": 28,
+      "value": 25000000,
+      "rating": 91,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1385
+    },
+    {
+      "id": "355915",
+      "score": 1832.796643185911,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Cristian Romero",
+      "age": 28,
+      "value": 40000000,
+      "rating": 92,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.952Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1514
+    },
+    {
+      "id": "339808",
+      "score": 1832.7600154546494,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Theo Hernández",
+      "age": 29,
       "value": 20000000,
       "rating": 90,
       "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 593
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1310
     },
     {
-      "id": "257814",
-      "score": 1840.6145196642615,
+      "id": "340918",
+      "score": 1832.675535148705,
       "reasons": [
         "assigned",
         "high_rating",
         "valuable"
       ],
-      "player_name": "Gregor Kobel",
-      "age": 28,
+      "player_name": "Caoimhín Kelleher",
+      "age": 27,
+      "value": 32000000,
+      "rating": 90,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1336
+    },
+    {
+      "id": "346483",
+      "score": 1832.6692242799563,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Mason Mount",
+      "age": 27,
+      "value": 25000000,
+      "rating": 91,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1417
+    },
+    {
+      "id": "418560",
+      "score": 1832.6438989822984,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Erling Haaland",
+      "age": 26,
+      "value": 220000000,
+      "rating": 98,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.952Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 2135
+    },
+    {
+      "id": "357164",
+      "score": 1832.6412430305109,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Rafael Leão",
+      "age": 27,
+      "value": 40000000,
+      "rating": 92,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.952Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1528
+    },
+    {
+      "id": "351478",
+      "score": 1832.247423858156,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Mikel Oyarzabal",
+      "age": 29,
+      "value": 25000000,
+      "rating": 91,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1455
+    },
+    {
+      "id": "346314",
+      "score": 1831.8819523822347,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Trevoh Chalobah",
+      "age": 27,
+      "value": 35000000,
+      "rating": 90,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.867Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1411
+    },
+    {
+      "id": "357119",
+      "score": 1831.7478956084583,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Ibrahima Konaté",
+      "age": 27,
+      "value": 45000000,
+      "rating": 91,
+      "assigned": true,
+      "scraped_at": "2026-11-23T15:54:50.952Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1523
+    },
+    {
+      "id": "357153",
+      "score": 1831.685643074911,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Diogo Costa",
+      "age": 27,
       "value": 40000000,
       "rating": 91,
       "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 718
+      "scraped_at": "2026-11-23T15:54:50.952Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1524
     },
     {
-      "id": "257455",
-      "score": 1840.2441744718715,
+      "id": "354362",
+      "score": 1830.6359323268616,
       "reasons": [
         "assigned",
         "high_rating",
         "valuable"
       ],
-      "player_name": "João Palhinha",
-      "age": 31,
-      "value": 15000000,
-      "rating": 91,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 713
-    },
-    {
-      "id": "248410",
-      "score": 1840.2265596743478,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Giorgian de Arrascaeta",
-      "age": 32,
-      "value": 14000000,
-      "rating": 90,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 622
-    },
-    {
-      "id": "251664",
-      "score": 1839.936473315277,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Ivan Toney",
-      "age": 30,
-      "value": 20000000,
-      "rating": 90,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 662
-    },
-    {
-      "id": "262396",
-      "score": 1839.8431457868408,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Unai Simón",
+      "player_name": "Rodrigo Bentancur",
       "age": 29,
-      "value": 22000000,
-      "rating": 91,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 764
-    },
-    {
-      "id": "255901",
-      "score": 1839.4700795319513,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Rodrigo De Paul",
-      "age": 32,
-      "value": 14000000,
-      "rating": 90,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.892Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 690
-    },
-    {
-      "id": "342229",
-      "score": 1839.3926975893896,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Kylian Mbappé",
-      "age": 27,
-      "value": 200000000,
-      "rating": 97,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:49.120Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 1430
-    },
-    {
-      "id": "270541",
-      "score": 1839.3383906057534,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Serhou Guirassy",
-      "age": 30,
-      "value": 32000000,
-      "rating": 91,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 824
-    },
-    {
-      "id": "284857",
-      "score": 1839.2986763366002,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Marc Cucurella",
-      "age": 28,
-      "value": 60000000,
-      "rating": 92,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 942
-    },
-    {
-      "id": "258889",
-      "score": 1839.2101549380302,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Dominic Solanke",
-      "age": 29,
-      "value": 25000000,
-      "rating": 90,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 736
-    },
-    {
-      "id": "258919",
-      "score": 1839.2037494208182,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Dean Henderson",
-      "age": 29,
-      "value": 28000000,
-      "rating": 90,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 741
-    },
-    {
-      "id": "282411",
-      "score": 1839.177545737126,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Marcos Llorente",
-      "age": 31,
-      "value": 20000000,
-      "rating": 92,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 910
-    },
-    {
-      "id": "266302",
-      "score": 1839.1460407409859,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Sergej Milinković-Savić",
-      "age": 31,
-      "value": 12000000,
-      "rating": 91,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 803
-    },
-    {
-      "id": "314353",
-      "score": 1838.9402382456,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Trent Alexander-Arnold",
-      "age": 28,
-      "value": 60000000,
-      "rating": 94,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 1154
-    },
-    {
-      "id": "260827",
-      "score": 1838.8494642923677,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Joachim Andersen",
-      "age": 30,
-      "value": 16000000,
-      "rating": 90,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 751
-    },
-    {
-      "id": "316264",
-      "score": 1838.7425604508924,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Martin Ødegaard",
-      "age": 27,
-      "value": 80000000,
-      "rating": 94,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 1183
-    },
-    {
-      "id": "263918",
-      "score": 1838.578000283499,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Aleksandr Golovin",
-      "age": 30,
-      "value": 18000000,
-      "rating": 90,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 780
-    },
-    {
-      "id": "265088",
-      "score": 1838.5426724594454,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Manuel Locatelli",
-      "age": 28,
-      "value": 25000000,
-      "rating": 90,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 796
-    },
-    {
-      "id": "293385",
-      "score": 1838.2974526187227,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Dani Olmo",
-      "age": 28,
-      "value": 60000000,
-      "rating": 92,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 1032
-    },
-    {
-      "id": "281963",
-      "score": 1838.265284742282,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Lucas Hernández",
-      "age": 30,
-      "value": 18000000,
-      "rating": 91,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 898
-    },
-    {
-      "id": "284730",
-      "score": 1837.8065975474767,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Manuel Akanji",
-      "age": 31,
       "value": 17000000,
-      "rating": 91,
+      "rating": 90,
       "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 937
+      "scraped_at": "2026-11-23T15:54:50.952Z",
+      "source_age_days": 21.3,
+      "rotation_rank": 1495
     },
     {
-      "id": "309400",
-      "score": 1837.2628547769161,
+      "id": "368887",
+      "score": 1829.0718216825537,
       "reasons": [
         "assigned",
         "high_rating",
         "valuable"
       ],
-      "player_name": "Kai Havertz",
-      "age": 27,
-      "value": 60000000,
-      "rating": 92,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:48.971Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 1125
-    },
-    {
-      "id": "318528",
-      "score": 1836.3826945565665,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Marcus Thuram",
-      "age": 29,
-      "value": 50000000,
-      "rating": 92,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:49.120Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 1197
-    },
-    {
-      "id": "296622",
-      "score": 1836.2758660830707,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Marco Asensio",
-      "age": 30,
-      "value": 12000000,
-      "rating": 91,
-      "assigned": true,
-      "scraped_at": "2026-11-16T13:34:55.695Z",
-      "source_age_days": 21.1,
-      "rotation_rank": 1061
-    },
-    {
-      "id": "364135",
-      "score": 1829.093758277352,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Moise Kean",
+      "player_name": "Loïs Openda",
       "age": 26,
-      "value": 32000000,
+      "value": 25000000,
       "rating": 90,
       "assigned": true,
       "scraped_at": "2026-10-26T11:02:42.120Z",
-      "source_age_days": 42.2,
-      "rotation_rank": 1655
+      "source_age_days": 49.5,
+      "rotation_rank": 1651
     },
     {
-      "id": "363205",
-      "score": 1828.8746807602924,
+      "id": "392757",
+      "score": 1829.0436772385935,
       "reasons": [
         "assigned",
         "high_rating",
         "valuable"
       ],
-      "player_name": "Gabriel Jesus",
-      "age": 29,
-      "value": 17000000,
-      "rating": 90,
-      "assigned": true,
-      "scraped_at": "2026-10-26T11:02:42.120Z",
-      "source_age_days": 42.2,
-      "rotation_rank": 1650
-    },
-    {
-      "id": "406625",
-      "score": 1828.8011510427464,
-      "reasons": [
-        "assigned",
-        "high_rating",
-        "valuable"
-      ],
-      "player_name": "Lautaro Martínez",
-      "age": 28,
-      "value": 85000000,
-      "rating": 94,
+      "player_name": "Marc Guéhi",
+      "age": 26,
+      "value": 70000000,
+      "rating": 92,
       "assigned": true,
       "scraped_at": "2026-10-26T11:02:42.210Z",
-      "source_age_days": 42.2,
-      "rotation_rank": 2079
+      "source_age_days": 49.5,
+      "rotation_rank": 1874
     },
     {
-      "id": "406635",
-      "score": 1828.683456033117,
+      "id": "411295",
+      "score": 1828.9901751850916,
       "reasons": [
         "assigned",
         "high_rating",
         "valuable"
       ],
-      "player_name": "Phil Foden",
-      "age": 26,
+      "player_name": "Raphael Dias Belloli",
+      "age": 29,
       "value": 70000000,
       "rating": 94,
       "assigned": true,
       "scraped_at": "2026-10-26T11:02:42.210Z",
-      "source_age_days": 42.2,
-      "rotation_rank": 2082
+      "source_age_days": 49.5,
+      "rotation_rank": 2059
     },
     {
-      "id": "369316",
-      "score": 1828.5430668206325,
+      "id": "401923",
+      "score": 1828.8748392631696,
       "reasons": [
         "assigned",
         "high_rating",
         "valuable"
       ],
-      "player_name": "Ferdi Kadıoğlu",
-      "age": 26,
-      "value": 35000000,
+      "player_name": "Victor Osimhen",
+      "age": 27,
+      "value": 75000000,
+      "rating": 93,
+      "assigned": true,
+      "scraped_at": "2026-10-26T11:02:42.210Z",
+      "source_age_days": 49.5,
+      "rotation_rank": 1982
+    },
+    {
+      "id": "370789",
+      "score": 1828.8720214827536,
+      "reasons": [
+        "assigned",
+        "high_rating",
+        "valuable"
+      ],
+      "player_name": "Julian Ryerson",
+      "age": 28,
+      "value": 25000000,
       "rating": 90,
       "assigned": true,
-      "scraped_at": "2026-10-26T11:02:42.120Z",
-      "source_age_days": 42.2,
-      "rotation_rank": 1708
+      "scraped_at": "2026-10-26T11:02:42.210Z",
+      "source_age_days": 49.5,
+      "rotation_rank": 1669
     }
   ]
 }

@@ -1,32 +1,32 @@
 # Canonical League Player Coverage Audit
 
-Generated: 2026-12-07T16:55:18.962Z
+Generated: 2026-12-14T22:25:58.909Z
 Season: 2026-27
 
 Big Five expected: 2797
-Imported: 2896 (103.5%)
-Published: 2896 (103.5%)
+Imported: 2901 (103.7%)
+Published: 2901 (103.7%)
 Clubs: 96 complete, 0 thin, 0 missing
-Metadata errors: 91 false positives, 69 false negatives
+Metadata errors: 91 false positives, 68 false negatives
 
 ## Leagues
 
 ### Premier League
-- Players: 592/593 imported (99.8%), 592 published
+- Players: 598/593 imported (100.8%), 598 published
 - Clubs: 20 complete, 0 thin, 0 missing
-- Ratings: 542 rated 84+, 406 rated 87+, 136 rated 90+
-- Metadata: 3 players wrongly labelled as league members; 24 canonical players carrying other/stale league metadata
+- Ratings: 545 rated 84+, 409 rated 87+, 136 rated 90+
+- Metadata: 3 players wrongly labelled as league members; 23 canonical players carrying other/stale league metadata
 - Status: strong
-- Club coverage: Fulham FC 24/24 (complete), Newcastle United 25/25 (complete), Aston Villa 26/26 (complete), Everton FC 27/27 (complete), Leeds United 27/27 (complete), Sunderland AFC 27/27 (complete), Arsenal FC 28/28 (complete), Crystal Palace 28/28 (complete), Coventry City 29/29 (complete), Liverpool FC 29/29 (complete), Manchester City 29/29 (complete), AFC Bournemouth 31/31 (complete), Brentford FC 31/31 (complete), Ipswich Town 31/31 (complete), Tottenham Hotspur 31/31 (complete), Hull City 32/32 (complete), Nottingham Forest 32/32 (complete), Brighton & Hove Albion 33/33 (complete), Manchester United 33/33 (complete), Chelsea FC 39/39 (complete)
+- Club coverage: Fulham FC 24/24 (complete), Newcastle United 25/25 (complete), Aston Villa 26/26 (complete), Everton FC 26/26 (complete), Leeds United 27/27 (complete), Sunderland AFC 27/27 (complete), Arsenal FC 28/28 (complete), Crystal Palace 28/28 (complete), Coventry City 29/29 (complete), AFC Bournemouth 31/31 (complete), Brentford FC 31/31 (complete), Ipswich Town 31/31 (complete), Tottenham Hotspur 31/31 (complete), Hull City 32/32 (complete), Nottingham Forest 32/32 (complete), Brighton & Hove Albion 33/33 (complete), Liverpool FC 33/33 (complete), Manchester City 33/33 (complete), Manchester United 33/33 (complete), Chelsea FC 38/38 (complete)
 - Wrongly tagged clubs: FC Ararat-Armenia, FC Noah Yerevan
 
 ### Ligue 1
-- Players: 484/478 imported (101.3%), 484 published
+- Players: 483/478 imported (101%), 483 published
 - Clubs: 18 complete, 0 thin, 0 missing
-- Ratings: 350 rated 84+, 144 rated 87+, 24 rated 90+
+- Ratings: 349 rated 84+, 143 rated 87+, 24 rated 90+
 - Metadata: 52 players wrongly labelled as league members; 8 canonical players carrying other/stale league metadata
 - Status: strong
-- Club coverage: Stade Brestois 29 21/21 (complete), Angers SCO 22/22 (complete), FC Toulouse 23/23 (complete), Olympique Marseille 23/23 (complete), FC Lorient 24/24 (complete), Le Mans FC 24/24 (complete), ESTAC Troyes 25/25 (complete), Paris Saint-Germain 26/26 (complete), Le Havre AC 27/27 (complete), OGC Nice 27/27 (complete), AS Monaco 28/28 (complete), RC Lens 29/29 (complete), AJ Auxerre 30/30 (complete), LOSC Lille 30/30 (complete), Paris FC 30/30 (complete), Stade Rennais FC 30/30 (complete), Olympique Lyon 32/32 (complete), RC Strasbourg Alsace 33/33 (complete)
+- Club coverage: Stade Brestois 29 21/21 (complete), Angers SCO 22/22 (complete), FC Toulouse 23/23 (complete), Olympique Marseille 23/23 (complete), FC Lorient 24/24 (complete), Le Mans FC 24/24 (complete), ESTAC Troyes 25/25 (complete), Paris Saint-Germain 26/26 (complete), Le Havre AC 27/27 (complete), OGC Nice 27/27 (complete), AS Monaco 28/28 (complete), LOSC Lille 29/29 (complete), RC Lens 29/29 (complete), AJ Auxerre 30/30 (complete), Paris FC 30/30 (complete), Stade Rennais FC 30/30 (complete), Olympique Lyon 32/32 (complete), RC Strasbourg Alsace 33/33 (complete)
 - Wrongly tagged clubs: Club Africain, CR Belouizdad, Esperance Tunis
 
 ### Bundesliga

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:55:19.510Z",
+  "generated_at": "2026-12-14T22:25:59.341Z",
   "policy": {
     "version": "tbg-data-quality-audit-v1.0",
     "top_club_slots": 80,
@@ -44,7 +44,7 @@
     "healthy": 0,
     "review": 80,
     "critical": 0,
-    "first_team_target_met": 34,
+    "first_team_target_met": 36,
     "development_target_met": 2,
     "review_items": 85
   },
@@ -82,6 +82,13 @@
       "development_candidates_missing": 0,
       "elite_youth_missing": [],
       "suspicious_ratings": [
+        {
+          "player_name": "Federico Valverde",
+          "rating": 97,
+          "expected_rating": 93,
+          "gap": 4,
+          "market_value_eur": 90000000
+        },
         {
           "player_name": "Bernardo Silva",
           "rating": 94,
@@ -132,7 +139,7 @@
         {
           "severity": "review",
           "type": "rating_sanity",
-          "detail": "4 ratings differ materially from value benchmark"
+          "detail": "5 ratings differ materially from value benchmark"
         }
       ]
     },
@@ -157,17 +164,10 @@
       "elite_youth_missing": [],
       "suspicious_ratings": [
         {
-          "player_name": "Rodrigo Hernández Cascante",
-          "rating": 95,
-          "expected_rating": 91,
-          "gap": 4,
-          "market_value_eur": 60000000
-        },
-        {
           "player_name": "Frenkie de Jong",
-          "rating": 92,
+          "rating": 93,
           "expected_rating": 87,
-          "gap": 5,
+          "gap": 6,
           "market_value_eur": 25000000
         }
       ],
@@ -187,7 +187,7 @@
         {
           "severity": "review",
           "type": "rating_sanity",
-          "detail": "2 ratings differ materially from value benchmark"
+          "detail": "1 ratings differ materially from value benchmark"
         }
       ]
     },
@@ -197,13 +197,13 @@
       "club_id": "281",
       "league": "Premier League",
       "country": "England",
-      "imported_players": 29,
-      "published_players": 29,
-      "senior_players": 22,
+      "imported_players": 33,
+      "published_players": 33,
+      "senior_players": 26,
       "development_players_u21": 7,
       "depth": {
-        "ATT": 7,
-        "MID": 7,
+        "ATT": 9,
+        "MID": 9,
         "DEF": 12,
         "GK": 3
       },
@@ -219,23 +219,13 @@
           "market_value_eur": 10000000
         }
       ],
-      "health_score": 79,
+      "health_score": 91,
       "status": "review",
       "issues": [
         {
           "severity": "warning",
-          "type": "senior_depth",
-          "detail": "22/25 senior players"
-        },
-        {
-          "severity": "warning",
           "type": "development_depth",
           "detail": "7/15 U21 players"
-        },
-        {
-          "severity": "warning",
-          "type": "position_depth",
-          "detail": "MID: 7/8"
         },
         {
           "severity": "review",
@@ -250,27 +240,20 @@
       "club_id": "31",
       "league": "Premier League",
       "country": "England",
-      "imported_players": 29,
-      "published_players": 29,
-      "senior_players": 24,
-      "development_players_u21": 5,
+      "imported_players": 33,
+      "published_players": 33,
+      "senior_players": 26,
+      "development_players_u21": 7,
       "depth": {
-        "MID": 7,
-        "ATT": 7,
-        "DEF": 10,
-        "GK": 5
+        "MID": 8,
+        "ATT": 9,
+        "GK": 5,
+        "DEF": 11
       },
       "senior_candidates_missing": 0,
       "development_candidates_missing": 0,
       "elite_youth_missing": [],
       "suspicious_ratings": [
-        {
-          "player_name": "Virgil van Dijk",
-          "rating": 94,
-          "expected_rating": 87,
-          "gap": 7,
-          "market_value_eur": 15000000
-        },
         {
           "player_name": "Alisson Ramses Becker",
           "rating": 93,
@@ -279,37 +262,34 @@
           "market_value_eur": 15000000
         },
         {
-          "player_name": "Federico Chiesa",
-          "rating": 89,
-          "expected_rating": 85,
-          "gap": 4,
-          "market_value_eur": 13000000
+          "player_name": "Virgil van Dijk",
+          "rating": 93,
+          "expected_rating": 87,
+          "gap": 6,
+          "market_value_eur": 15000000
         },
         {
           "player_name": "Joe Gomez",
           "rating": 89,
           "expected_rating": 85,
           "gap": 4,
-          "market_value_eur": 13000000
+          "market_value_eur": 11000000
+        },
+        {
+          "player_name": "Federico Chiesa",
+          "rating": 89,
+          "expected_rating": 85,
+          "gap": 4,
+          "market_value_eur": 10000000
         }
       ],
-      "health_score": 79,
+      "health_score": 91,
       "status": "review",
       "issues": [
         {
           "severity": "warning",
-          "type": "senior_depth",
-          "detail": "24/25 senior players"
-        },
-        {
-          "severity": "warning",
           "type": "development_depth",
-          "detail": "5/15 U21 players"
-        },
-        {
-          "severity": "warning",
-          "type": "position_depth",
-          "detail": "MID: 7/8"
+          "detail": "7/15 U21 players"
         },
         {
           "severity": "review",
@@ -570,12 +550,12 @@
       "club_id": "631",
       "league": "Premier League",
       "country": "England",
-      "imported_players": 39,
-      "published_players": 39,
-      "senior_players": 27,
+      "imported_players": 38,
+      "published_players": 38,
+      "senior_players": 26,
       "development_players_u21": 12,
       "depth": {
-        "MID": 8,
+        "MID": 7,
         "DEF": 16,
         "ATT": 11,
         "GK": 4
@@ -584,13 +564,18 @@
       "development_candidates_missing": 0,
       "elite_youth_missing": [],
       "suspicious_ratings": [],
-      "health_score": 94,
+      "health_score": 88,
       "status": "review",
       "issues": [
         {
           "severity": "warning",
           "type": "development_depth",
           "detail": "12/15 U21 players"
+        },
+        {
+          "severity": "warning",
+          "type": "position_depth",
+          "detail": "MID: 7/8"
         }
       ]
     },
@@ -913,8 +898,16 @@
       "senior_candidates_missing": 0,
       "development_candidates_missing": 0,
       "elite_youth_missing": [],
-      "suspicious_ratings": [],
-      "health_score": 88,
+      "suspicious_ratings": [
+        {
+          "player_name": "James Maddison",
+          "rating": 91,
+          "expected_rating": 87,
+          "gap": 4,
+          "market_value_eur": 17000000
+        }
+      ],
+      "health_score": 85,
       "status": "review",
       "issues": [
         {
@@ -926,6 +919,11 @@
           "severity": "warning",
           "type": "development_depth",
           "detail": "8/15 U21 players"
+        },
+        {
+          "severity": "review",
+          "type": "rating_sanity",
+          "detail": "1 ratings differ materially from value benchmark"
         }
       ]
     },
@@ -1362,12 +1360,12 @@
       "club_id": "1082",
       "league": "Ligue 1",
       "country": "France",
-      "imported_players": 30,
-      "published_players": 30,
+      "imported_players": 29,
+      "published_players": 29,
       "senior_players": 19,
-      "development_players_u21": 11,
+      "development_players_u21": 10,
       "depth": {
-        "MID": 5,
+        "MID": 4,
         "ATT": 13,
         "DEF": 9,
         "GK": 3
@@ -1375,16 +1373,8 @@
       "senior_candidates_missing": 0,
       "development_candidates_missing": 0,
       "elite_youth_missing": [],
-      "suspicious_ratings": [
-        {
-          "player_name": "Ayyoub Bouaddi",
-          "rating": 89,
-          "expected_rating": 93,
-          "gap": -4,
-          "market_value_eur": 80000000
-        }
-      ],
-      "health_score": 79,
+      "suspicious_ratings": [],
+      "health_score": 82,
       "status": "review",
       "issues": [
         {
@@ -1395,17 +1385,12 @@
         {
           "severity": "warning",
           "type": "development_depth",
-          "detail": "11/15 U21 players"
+          "detail": "10/15 U21 players"
         },
         {
           "severity": "warning",
           "type": "position_depth",
-          "detail": "MID: 5/8"
-        },
-        {
-          "severity": "review",
-          "type": "rating_sanity",
-          "detail": "1 ratings differ materially from value benchmark"
+          "detail": "MID: 4/8"
         }
       ]
     },
@@ -1431,9 +1416,9 @@
       "suspicious_ratings": [
         {
           "player_name": "Denis Zakaria",
-          "rating": 91,
+          "rating": 92,
           "expected_rating": 87,
-          "gap": 4,
+          "gap": 5,
           "market_value_eur": 25000000
         },
         {
@@ -1725,12 +1710,12 @@
       "club_id": "29",
       "league": "Premier League",
       "country": "England",
-      "imported_players": 27,
-      "published_players": 27,
-      "senior_players": 22,
+      "imported_players": 26,
+      "published_players": 26,
+      "senior_players": 21,
       "development_players_u21": 5,
       "depth": {
-        "ATT": 8,
+        "ATT": 7,
         "GK": 3,
         "MID": 8,
         "DEF": 8
@@ -1760,7 +1745,7 @@
         {
           "severity": "warning",
           "type": "senior_depth",
-          "detail": "22/25 senior players"
+          "detail": "21/25 senior players"
         },
         {
           "severity": "warning",
@@ -3230,14 +3215,14 @@
       "club_id": "1023",
       "league": "Brasileirão",
       "country": "Brazil",
-      "imported_players": 27,
-      "published_players": 27,
-      "senior_players": 23,
+      "imported_players": 26,
+      "published_players": 26,
+      "senior_players": 22,
       "development_players_u21": 4,
       "depth": {
         "MID": 6,
         "DEF": 11,
-        "ATT": 7,
+        "ATT": 6,
         "GK": 3
       },
       "senior_candidates_missing": 0,
@@ -3258,7 +3243,7 @@
         {
           "severity": "warning",
           "type": "senior_depth",
-          "detail": "23/25 senior players"
+          "detail": "22/25 senior players"
         },
         {
           "severity": "warning",
@@ -3751,29 +3736,16 @@
     },
     {
       "priority": "medium",
-      "club": "LOSC Lille",
-      "league": "Ligue 1",
-      "issue": "rating_sanity",
-      "player": "Ayyoub Bouaddi",
-      "age": 18,
-      "market_value_eur": 80000000,
-      "tbg_rating": 89,
-      "expected_rating": 93,
-      "gap": -4,
-      "transfermarkt_player_id": "1097139"
-    },
-    {
-      "priority": "medium",
-      "club": "FC Barcelona",
+      "club": "Real Madrid",
       "league": "LaLiga",
       "issue": "rating_sanity",
-      "player": "Rodrigo Hernández Cascante",
-      "age": 30,
-      "market_value_eur": 60000000,
-      "tbg_rating": 95,
-      "expected_rating": 91,
+      "player": "Federico Valverde",
+      "age": 28,
+      "market_value_eur": 90000000,
+      "tbg_rating": 97,
+      "expected_rating": 93,
       "gap": 4,
-      "transfermarkt_player_id": "357565"
+      "transfermarkt_player_id": "369081"
     },
     {
       "priority": "medium",
@@ -3887,9 +3859,9 @@
       "player": "Frenkie de Jong",
       "age": 29,
       "market_value_eur": 25000000,
-      "tbg_rating": 92,
+      "tbg_rating": 93,
       "expected_rating": 87,
-      "gap": 5,
+      "gap": 6,
       "transfermarkt_player_id": "326330"
     },
     {
@@ -3937,7 +3909,7 @@
       "league": "Bundesliga",
       "issue": "rating_sanity",
       "player": "Christopher Nkunku",
-      "age": 28,
+      "age": 29,
       "market_value_eur": 25000000,
       "tbg_rating": 91,
       "expected_rating": 87,
@@ -3950,11 +3922,11 @@
       "league": "Ligue 1",
       "issue": "rating_sanity",
       "player": "Denis Zakaria",
-      "age": 29,
+      "age": 30,
       "market_value_eur": 25000000,
-      "tbg_rating": 91,
+      "tbg_rating": 92,
       "expected_rating": 87,
-      "gap": 4,
+      "gap": 5,
       "transfermarkt_player_id": "334526"
     },
     {
@@ -4206,6 +4178,19 @@
     },
     {
       "priority": "medium",
+      "club": "Tottenham Hotspur",
+      "league": "Premier League",
+      "issue": "rating_sanity",
+      "player": "James Maddison",
+      "age": 30,
+      "market_value_eur": 17000000,
+      "tbg_rating": 91,
+      "expected_rating": 87,
+      "gap": 4,
+      "transfermarkt_player_id": "294057"
+    },
+    {
+      "priority": "medium",
       "club": "Inter Milan",
       "league": "Serie A",
       "issue": "rating_sanity",
@@ -4248,26 +4233,26 @@
       "club": "Liverpool FC",
       "league": "Premier League",
       "issue": "rating_sanity",
-      "player": "Virgil van Dijk",
-      "age": 35,
+      "player": "Alisson Ramses Becker",
+      "age": 34,
       "market_value_eur": 15000000,
-      "tbg_rating": 94,
+      "tbg_rating": 93,
       "expected_rating": 87,
-      "gap": 7,
-      "transfermarkt_player_id": "139208"
+      "gap": 6,
+      "transfermarkt_player_id": "105470"
     },
     {
       "priority": "medium",
       "club": "Liverpool FC",
       "league": "Premier League",
       "issue": "rating_sanity",
-      "player": "Alisson Ramses Becker",
-      "age": 33,
+      "player": "Virgil van Dijk",
+      "age": 35,
       "market_value_eur": 15000000,
       "tbg_rating": 93,
       "expected_rating": 87,
       "gap": 6,
-      "transfermarkt_player_id": "105470"
+      "transfermarkt_player_id": "139208"
     },
     {
       "priority": "medium",
@@ -4411,32 +4396,6 @@
       "expected_rating": 85,
       "gap": 5,
       "transfermarkt_player_id": "255901"
-    },
-    {
-      "priority": "medium",
-      "club": "Liverpool FC",
-      "league": "Premier League",
-      "issue": "rating_sanity",
-      "player": "Federico Chiesa",
-      "age": 28,
-      "market_value_eur": 13000000,
-      "tbg_rating": 89,
-      "expected_rating": 85,
-      "gap": 4,
-      "transfermarkt_player_id": "341092"
-    },
-    {
-      "priority": "medium",
-      "club": "Liverpool FC",
-      "league": "Premier League",
-      "issue": "rating_sanity",
-      "player": "Joe Gomez",
-      "age": 29,
-      "market_value_eur": 13000000,
-      "tbg_rating": 89,
-      "expected_rating": 85,
-      "gap": 4,
-      "transfermarkt_player_id": "256178"
     },
     {
       "priority": "medium",
@@ -4674,6 +4633,19 @@
     },
     {
       "priority": "medium",
+      "club": "Liverpool FC",
+      "league": "Premier League",
+      "issue": "rating_sanity",
+      "player": "Joe Gomez",
+      "age": 29,
+      "market_value_eur": 11000000,
+      "tbg_rating": 89,
+      "expected_rating": 85,
+      "gap": 4,
+      "transfermarkt_player_id": "256178"
+    },
+    {
+      "priority": "medium",
       "club": "FC Porto",
       "league": "Liga Portugal",
       "issue": "rating_sanity",
@@ -4697,6 +4669,19 @@
       "expected_rating": 85,
       "gap": 6,
       "transfermarkt_player_id": "51471"
+    },
+    {
+      "priority": "medium",
+      "club": "Liverpool FC",
+      "league": "Premier League",
+      "issue": "rating_sanity",
+      "player": "Federico Chiesa",
+      "age": 29,
+      "market_value_eur": 10000000,
+      "tbg_rating": 89,
+      "expected_rating": 85,
+      "gap": 4,
+      "transfermarkt_player_id": "341092"
     },
     {
       "priority": "medium",

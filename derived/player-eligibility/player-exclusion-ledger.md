@@ -1,13 +1,13 @@
 # Player Exclusion Ledger
 
-Generated: 2026-12-07T16:55:08.971Z
+Generated: 2026-12-14T22:25:49.656Z
 
 Policy: tbg-player-publication-policy-v1.0
 
-- Master players: 9241
-- Registry players: 9241
-- Active registry players: 9232
-- Eligible master players: 9232
+- Master players: 9245
+- Registry players: 9245
+- Active registry players: 9236
+- Eligible master players: 9236
 - Excluded players: 9
 
 ## Reasons

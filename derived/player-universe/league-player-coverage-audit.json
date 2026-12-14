@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-07T16:55:18.962Z",
+  "generated_at": "2026-12-14T22:25:58.909Z",
   "benchmarks_version": "2.0",
   "season": "2026-27",
   "methodology": "canonical_club_membership",
   "totals": {
     "expected_players": 2797,
-    "imported_players": 2896,
-    "published_players": 2896,
-    "estimated_not_imported": 1,
+    "imported_players": 2901,
+    "published_players": 2901,
+    "estimated_not_imported": 0,
     "clubs_complete": 96,
     "clubs_thin": 0,
     "clubs_missing": 0,
     "metadata_false_positive_count": 91,
-    "metadata_false_negative_count": 69,
-    "imported_coverage_pct": 103.5,
-    "published_coverage_pct": 103.5
+    "metadata_false_negative_count": 68,
+    "imported_coverage_pct": 103.7,
+    "published_coverage_pct": 103.7
   },
   "leagues": [
     {
@@ -24,11 +24,11 @@
       "season": "2026-27",
       "expected_players": 593,
       "expected_clubs": 20,
-      "imported_players": 592,
-      "published_players": 592,
-      "estimated_not_imported": 1,
-      "imported_coverage_pct": 99.8,
-      "published_coverage_pct": 99.8,
+      "imported_players": 598,
+      "published_players": 598,
+      "estimated_not_imported": 0,
+      "imported_coverage_pct": 100.8,
+      "published_coverage_pct": 100.8,
       "clubs_complete": 20,
       "clubs_thin": 0,
       "clubs_missing": 0,
@@ -69,12 +69,12 @@
         {
           "club_id": "29",
           "club_name": "Everton FC",
-          "imported_players": 27,
-          "published_players": 27,
+          "imported_players": 26,
+          "published_players": 26,
           "excluded_from_publication": 0,
           "metadata_mismatch_players": 1,
           "youngest_age": 19,
-          "total_market_value_eur": 543800000,
+          "total_market_value_eur": 488800000,
           "status": "complete"
         },
         {
@@ -133,28 +133,6 @@
           "status": "complete"
         },
         {
-          "club_id": "31",
-          "club_name": "Liverpool FC",
-          "imported_players": 29,
-          "published_players": 29,
-          "excluded_from_publication": 0,
-          "metadata_mismatch_players": 1,
-          "youngest_age": 17,
-          "total_market_value_eur": 1044500000,
-          "status": "complete"
-        },
-        {
-          "club_id": "281",
-          "club_name": "Manchester City",
-          "imported_players": 29,
-          "published_players": 29,
-          "excluded_from_publication": 0,
-          "metadata_mismatch_players": 4,
-          "youngest_age": 17,
-          "total_market_value_eur": 1410800000,
-          "status": "complete"
-        },
-        {
           "club_id": "989",
           "club_name": "AFC Bournemouth",
           "imported_players": 31,
@@ -193,7 +171,7 @@
           "imported_players": 31,
           "published_players": 31,
           "excluded_from_publication": 0,
-          "metadata_mismatch_players": 0,
+          "metadata_mismatch_players": 1,
           "youngest_age": 19,
           "total_market_value_eur": 792500000,
           "status": "complete"
@@ -232,6 +210,28 @@
           "status": "complete"
         },
         {
+          "club_id": "31",
+          "club_name": "Liverpool FC",
+          "imported_players": 33,
+          "published_players": 33,
+          "excluded_from_publication": 0,
+          "metadata_mismatch_players": 0,
+          "youngest_age": 18,
+          "total_market_value_eur": 1094800000,
+          "status": "complete"
+        },
+        {
+          "club_id": "281",
+          "club_name": "Manchester City",
+          "imported_players": 33,
+          "published_players": 33,
+          "excluded_from_publication": 0,
+          "metadata_mismatch_players": 3,
+          "youngest_age": 17,
+          "total_market_value_eur": 1719800000,
+          "status": "complete"
+        },
+        {
           "club_id": "985",
           "club_name": "Manchester United",
           "imported_players": 33,
@@ -245,26 +245,26 @@
         {
           "club_id": "631",
           "club_name": "Chelsea FC",
-          "imported_players": 39,
-          "published_players": 39,
+          "imported_players": 38,
+          "published_players": 38,
           "excluded_from_publication": 0,
           "metadata_mismatch_players": 2,
           "youngest_age": 18,
-          "total_market_value_eur": 1333700000,
+          "total_market_value_eur": 1233700000,
           "status": "complete"
         }
       ],
-      "under_21": 117,
-      "under_23": 210,
-      "value_1m_plus": 538,
-      "value_5m_plus": 456,
-      "value_20m_plus": 262,
-      "rated_84_plus": 542,
-      "rated_87_plus": 406,
+      "under_21": 119,
+      "under_23": 216,
+      "value_1m_plus": 544,
+      "value_5m_plus": 460,
+      "value_20m_plus": 264,
+      "rated_84_plus": 545,
+      "rated_87_plus": 409,
       "rated_90_plus": 136,
-      "total_market_value_eur": 13272300000,
+      "total_market_value_eur": 13476600000,
       "metadata_false_positive_count": 3,
-      "metadata_false_negative_count": 24,
+      "metadata_false_negative_count": 23,
       "metadata_false_positives": [
         {
           "transfermarkt_player_id": "284739",
@@ -335,17 +335,6 @@
           "tbg_rating": null
         },
         {
-          "transfermarkt_player_id": "226049",
-          "player_name": "Freddie Woodman",
-          "current_club_id": "31",
-          "current_club": "",
-          "competition_code": "",
-          "competition_name": "",
-          "age": 29,
-          "market_value_eur": 3000000,
-          "tbg_rating": null
-        },
-        {
           "transfermarkt_player_id": "380350",
           "player_name": "Igor Julio dos Santos de Paulo",
           "current_club_id": "1237",
@@ -401,14 +390,14 @@
           "tbg_rating": null
         },
         {
-          "transfermarkt_player_id": "475959",
-          "player_name": "Josko Gvardiol",
-          "current_club_id": "281",
-          "current_club": "club_281",
+          "transfermarkt_player_id": "294057",
+          "player_name": "James Maddison",
+          "current_club_id": "148",
+          "current_club": "club_148",
           "competition_code": "",
           "competition_name": "",
-          "age": 24,
-          "market_value_eur": 70000000,
+          "age": 30,
+          "market_value_eur": 17000000,
           "tbg_rating": null
         },
         {
@@ -576,11 +565,11 @@
       "season": "2026-27",
       "expected_players": 478,
       "expected_clubs": 18,
-      "imported_players": 484,
-      "published_players": 484,
+      "imported_players": 483,
+      "published_players": 483,
       "estimated_not_imported": 0,
-      "imported_coverage_pct": 101.3,
-      "published_coverage_pct": 101.3,
+      "imported_coverage_pct": 101,
+      "published_coverage_pct": 101,
       "clubs_complete": 18,
       "clubs_thin": 0,
       "clubs_missing": 0,
@@ -707,6 +696,17 @@
           "status": "complete"
         },
         {
+          "club_id": "1082",
+          "club_name": "LOSC Lille",
+          "imported_players": 29,
+          "published_players": 29,
+          "excluded_from_publication": 0,
+          "metadata_mismatch_players": 2,
+          "youngest_age": 19,
+          "total_market_value_eur": 237600000,
+          "status": "complete"
+        },
+        {
           "club_id": "826",
           "club_name": "RC Lens",
           "imported_players": 29,
@@ -726,17 +726,6 @@
           "metadata_mismatch_players": 0,
           "youngest_age": 17,
           "total_market_value_eur": 87350000,
-          "status": "complete"
-        },
-        {
-          "club_id": "1082",
-          "club_name": "LOSC Lille",
-          "imported_players": 30,
-          "published_players": 30,
-          "excluded_from_publication": 0,
-          "metadata_mismatch_players": 2,
-          "youngest_age": 18,
-          "total_market_value_eur": 317600000,
           "status": "complete"
         },
         {
@@ -784,15 +773,15 @@
           "status": "complete"
         }
       ],
-      "under_21": 147,
-      "under_23": 223,
-      "value_1m_plus": 375,
-      "value_5m_plus": 201,
-      "value_20m_plus": 51,
-      "rated_84_plus": 350,
-      "rated_87_plus": 144,
+      "under_21": 146,
+      "under_23": 222,
+      "value_1m_plus": 374,
+      "value_5m_plus": 200,
+      "value_20m_plus": 50,
+      "rated_84_plus": 349,
+      "rated_87_plus": 143,
       "rated_90_plus": 24,
-      "total_market_value_eur": 4168850000,
+      "total_market_value_eur": 4088850000,
       "metadata_false_positive_count": 52,
       "metadata_false_negative_count": 8,
       "metadata_false_positives": [

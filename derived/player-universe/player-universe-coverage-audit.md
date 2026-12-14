@@ -1,13 +1,13 @@
 # Player Universe Coverage Audit
 
-Generated: 2026-12-07T16:55:18.310Z
+Generated: 2026-12-14T22:25:58.406Z
 
 ## Pipeline stages
 - raw_import: 3578 rows / 3121 unique TM IDs
-- players_master: 9241 rows / 9241 unique TM IDs
-- player_registry: 9241 rows / 9241 unique TM IDs
-- rated_global_pool: 9232 rows / 9232 unique TM IDs
-- published_database: 9232 rows / 9232 unique TM IDs
+- players_master: 9245 rows / 9245 unique TM IDs
+- player_registry: 9245 rows / 9245 unique TM IDs
+- rated_global_pool: 9236 rows / 9236 unique TM IDs
+- published_database: 9236 rows / 9236 unique TM IDs
 
 ## Top 80 squad completeness
 - Complete: 80
