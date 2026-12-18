@@ -139,7 +139,9 @@ test("state-only events cannot be published into TBG releases", async () => {
 
 test("scheduled publication uses explicit safe defaults and does not expose a state-change switch", async () => {
   const workflow = await readFile(new URL("../.github/workflows/publish-player-updates.yml", import.meta.url), "utf8");
-  assert.match(workflow, /cron: "15 9 \* \* \*"/);
+  // Schedule paused while TBG is on hold; the workflow runs by hand only.
+  assert.doesNotMatch(workflow, /^\s*-\s*cron:/m);
+  assert.match(workflow, /workflow_dispatch:/);
   assert.match(workflow, /RELEASE_TARGET: \$\{\{ github\.event\.inputs\.target \|\| '30' \}\}/);
   assert.match(workflow, /RELEASE_MAX: \$\{\{ github\.event\.inputs\.max \|\| '40' \}\}/);
   assert.doesNotMatch(workflow, /includeStateChanges|INCLUDE_STATE_CHANGES/);

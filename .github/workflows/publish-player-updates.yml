@@ -1,8 +1,9 @@
 name: Publish Player Updates
 
 on:
-  schedule:
-    - cron: "15 9 * * *"
+  # Paused while TBG development is on hold (Dec 2026). To resume, restore:
+  #   schedule:
+  #     - cron: "15 9 * * *"
   workflow_dispatch:
     inputs:
       slot:

@@ -1,10 +1,11 @@
 name: Refresh Known Transfermarkt Players
 
 on:
-  schedule:
-    # Cost-control cadence: one small incremental refresh each Monday.
-    # Manager-facing release publishing remains a separate workflow and does not need Apify.
-    - cron: "15 5 * * 1"
+  # Paused while TBG development is on hold (Dec 2026), to save Apify spend.
+  # To resume the weekly refresh, restore:
+  #   schedule:
+  #     # Cost-control cadence: one small incremental refresh each Monday.
+  #     - cron: "15 5 * * 1"
   workflow_dispatch:
     inputs:
       edition:
