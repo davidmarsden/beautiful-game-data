@@ -6,11 +6,12 @@ const knownWorkflow = new URL("../.github/workflows/refresh-known-transfermarkt-
 const discoveryWorkflow = new URL("../.github/workflows/refresh-transfermarkt-and-publish.yml", import.meta.url);
 const monthlyWideWorkflow = new URL("../.github/workflows/refresh-wide-transfermarkt-monthly.yml", import.meta.url);
 
-test("scheduled refresh is a small weekly stale-cache batch with a hard Apify ceiling", async () => {
+test("known-player refresh is a small stale-cache batch with a hard Apify ceiling (schedule paused while TBG is on hold)", async () => {
   const workflow = await readFile(knownWorkflow, "utf8");
-  const crons = [...workflow.matchAll(/cron: "([^"]+)"/g)].map((match) => match[1]);
+  const crons = [...workflow.matchAll(/^\s*-\s*cron: "([^"]+)"/gm)].map((match) => match[1]);
 
-  assert.deepEqual(crons, ["15 5 * * 1"]);
+  assert.deepEqual(crons, []);
+  assert.match(workflow, /workflow_dispatch:/);
   assert.match(workflow, /REFRESH_EDITION: \$\{\{ github\.event_name == 'workflow_dispatch' && inputs\.edition \|\| 'daily' \}\}/);
   assert.match(workflow, /CUSTOM_LIMIT: \$\{\{ github\.event_name == 'workflow_dispatch' && inputs\.customLimit \|\| '' \}\}/);
   assert.match(workflow, /MIN_AGE_DAYS: \$\{\{ github\.event_name == 'workflow_dispatch' && inputs\.minAgeDays \|\| '21' \}\}/);
